@@ -2,14 +2,6 @@
   "name": "矢印（JR東日本）",
   "priority": 10,
   "default": {
-    "defaultScale": 0.3,
-    "texture": {
-      "processors": [
-        {
-          "type": "replaceColor",
-          "to": "foreground"
-        }
-      ]
-    }
+    "defaultScale": 0.4
   }
 }
