@@ -24,6 +24,7 @@ Please note that all of the following text is also written in Japanese.<br>
 なお、以下に記載がない場合でも以下のタイルを流用して別事業者の駅名標が作れる場合があります。
 
 - JR西日本（矢印、路線色の差分あり）
+- JR東日本（矢印の差分あり）
 
 ## 使用例
 この他の画像はGalleryからご覧いただけます。<br>
