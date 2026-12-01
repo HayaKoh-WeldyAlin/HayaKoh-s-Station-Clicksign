@@ -28,7 +28,7 @@ Please note that all of the following text is also written in Japanese.<br>
 ## 使用例
 この他の画像はGalleryからご覧いただけます。<br>
 ※撮影時に Modern UI を使用しています。フォントは使用環境により異なります。
-<img alt="JR西天王寺駅" src="https://github.com/HayaKoh-WeldyAlin/HayaKoh-s-Station-Clicksign/blob/main/Gallery/jrw.png" />
+<img alt="JR東中野駅" src="https://github.com/HayaKoh-WeldyAlin/HayaKoh-s-Station-Clicksign/blob/main/Gallery/jre_forked.png" />
 <img alt="ハピライン福井駅" src="https://github.com/HayaKoh-WeldyAlin/HayaKoh-s-Station-Clicksign/blob/main/Gallery/hapiline.png" />
 
 ## リクエスト
