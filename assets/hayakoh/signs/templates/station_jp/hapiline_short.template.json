@@ -1,16 +1,16 @@
 {
   "meta": {
-    "name": "ハピラインふくい",
+    "name": "ハピラインふくい（短形）",
     "author": "HayaKoh"
   },
   "sign": {
     "front": {
-      "base": "clicksigns:signs/tilesets/jrw/pink.png",
+      "base": "hayakoh:signs/tilesets/jrw/pink.png",
       "processors": [
         {
           "type": "tiler",
           "cornerSize": 3,
-          "outputWidth": 48,
+          "outputWidth": 32,
           "outputHeight": 16
         }
       ]
@@ -21,7 +21,7 @@
         {
           "type": "tiler",
           "cornerSize": 4,
-          "outputWidth": 48,
+          "outputWidth": 32,
           "outputHeight": 16
         }
       ]
@@ -29,11 +29,11 @@
     "elements": [
       {
         "type": "text",
-        "x": 24,
-        "y": 14,
+        "x": 16,
+        "y": 13,
         "alignment": "CENTER",
         "scale": 0.5555556,
-        "text": "ふくい",
+        "text": "たけふ",
         "style": {
           "color": "foreground",
           "outlineWidth": 1,
@@ -45,11 +45,11 @@
       },
       {
         "type": "text",
-        "x": 24,
-        "y": 10,
+        "x": 16,
+        "y": 9,
         "alignment": "CENTER",
-        "scale": 2.1111112,
-        "text": "福  井",
+        "scale": 1.4444444,
+        "text": "武 生",
         "style": {
           "color": "foreground",
           "outlineWidth": 1,
@@ -61,11 +61,11 @@
       },
       {
         "type": "text",
-        "x": 24,
+        "x": 16,
         "y": 5,
         "alignment": "CENTER",
-        "scale": 0.5555556,
-        "text": "Fukui　福井　후쿠이",
+        "scale": 0.44444445,
+        "text": "Takefu　武生　다케후",
         "style": {
           "color": "foreground",
           "outlineWidth": 1,
@@ -77,29 +77,12 @@
       },
       {
         "type": "symbol",
-        "x": 3,
+        "x": 2,
         "y": 2,
         "alignment": "CENTER",
-        "symbol": "clicksigns:signs/symbols/arrows/jrw/left_triangle.png",
+        "symbol": "hayakoh:signs/symbols/arrows/jrw/left_triangle.png",
         "texture": {
-          "base": "clicksigns:signs/symbols/arrows/jrw/left_triangle.png",
-          "processors": [
-            {
-              "type": "replaceColor",
-              "to": "white"
-            }
-          ]
-        },
-        "scale": 0.3
-      },
-      {
-        "type": "symbol",
-        "x": 45,
-        "y": 2,
-        "alignment": "CENTER",
-        "symbol": "clicksigns:signs/symbols/arrows/jrw/right_triangle.png",
-        "texture": {
-          "base": "clicksigns:signs/symbols/arrows/jrw/right_triangle.png",
+          "base": "hayakoh:signs/symbols/arrows/jrw/left_triangle.png",
           "processors": [
             {
               "type": "replaceColor",
@@ -111,11 +94,11 @@
       },
       {
         "type": "text",
-        "x": 6,
+        "x": 4,
         "y": 2,
         "alignment": "TOP_RIGHT",
         "scale": 0.44444445,
-        "text": "もりた",
+        "text": "おうしお",
         "style": {
           "color": "white",
           "outlineWidth": 1,
@@ -127,11 +110,11 @@
       },
       {
         "type": "text",
-        "x": 6,
+        "x": 4,
         "y": 1,
         "alignment": "CENTER_RIGHT",
         "scale": 0.33333334,
-        "text": "Morita",
+        "text": "Ōshio",
         "style": {
           "color": "white",
           "outlineWidth": 1,
@@ -143,11 +126,11 @@
       },
       {
         "type": "text",
-        "x": 42,
+        "x": 31,
         "y": 2,
         "alignment": "TOP_LEFT",
         "scale": 0.44444445,
-        "text": "えちぜんはなんどう",
+        "text": "さばえ",
         "style": {
           "color": "white",
           "outlineWidth": 1,
@@ -159,11 +142,11 @@
       },
       {
         "type": "text",
-        "x": 42,
+        "x": 31,
         "y": 1,
         "alignment": "CENTER_LEFT",
         "scale": 0.33333334,
-        "text": "Echizen-Hanandō",
+        "text": "Sabae",
         "style": {
           "color": "white",
           "outlineWidth": 1,
@@ -175,12 +158,12 @@
       },
       {
         "type": "symbol",
-        "x": 40,
-        "y": 10,
+        "x": 27,
+        "y": 11,
         "alignment": "CENTER",
-        "symbol": "clicksigns:signs/symbols/shapes/6diamonds.png",
+        "symbol": "hayakoh:signs/symbols/shapes/6diamonds.png",
         "texture": {
-          "base": "clicksigns:signs/symbols/shapes/6diamonds.png",
+          "base": "hayakoh:signs/symbols/shapes/6diamonds.png",
           "processors": [
             {
               "type": "replaceColor",
@@ -195,13 +178,52 @@
         "x": 5,
         "y": 7,
         "alignment": "CENTER",
-        "symbol": "clicksigns:signs/symbols/shapes/4diamonds.png",
+        "symbol": "hayakoh:signs/symbols/shapes/4diamonds.png",
         "texture": {
-          "base": "clicksigns:signs/symbols/shapes/4diamonds.png",
+          "base": "hayakoh:signs/symbols/shapes/4diamonds.png",
           "processors": [
             {
               "type": "replaceColor",
               "to": "#E43182"
+            }
+          ]
+        },
+        "scale": 0.1
+      },
+      {
+        "type": "symbol",
+        "x": 6,
+        "y": 10,
+        "alignment": "CENTER",
+        "symbol": "hayakoh:signs/symbols/shapes/diamond_b.png",
+        "texture": {
+          "base": "hayakoh:signs/symbols/shapes/diamond_b.png",
+          "processors": [
+            {
+              "type": "replaceColor",
+              "to": "#E43182"
+            }
+          ]
+        },
+        "scale": 0.1
+      },
+      {
+        "type": "symbol",
+        "x": 30,
+        "y": 6,
+        "alignment": "BOTTOM_CENTER",
+        "symbol": "hayakoh:signs/symbols/shapes/diamond_b.png",
+        "texture": {
+          "base": "hayakoh:signs/symbols/shapes/diamond_b.png",
+          "processors": [
+            {
+              "type": "replaceColor",
+              "to": "#B2D33E"
+            },
+            {
+              "type": "flip",
+              "flipX": true,
+              "flipY": false
             }
           ]
         },
@@ -210,11 +232,55 @@
       {
         "type": "symbol",
         "x": 13,
+        "y": 14,
+        "alignment": "CENTER",
+        "symbol": "hayakoh:signs/symbols/shapes/diamond_b.png",
+        "texture": {
+          "base": "hayakoh:signs/symbols/shapes/diamond_b.png",
+          "processors": [
+            {
+              "type": "replaceColor",
+              "to": "#e43182"
+            },
+            {
+              "type": "flip",
+              "flipX": true,
+              "flipY": false
+            }
+          ]
+        },
+        "scale": 0.1
+      },
+      {
+        "type": "symbol",
+        "x": 21,
         "y": 13,
         "alignment": "CENTER",
-        "symbol": "clicksigns:signs/symbols/shapes/diamond_b.png",
+        "symbol": "hayakoh:signs/symbols/shapes/2diamonds_a.png",
         "texture": {
-          "base": "clicksigns:signs/symbols/shapes/diamond_b.png",
+          "base": "hayakoh:signs/symbols/shapes/2diamonds_a.png",
+          "processors": [
+            {
+              "type": "replaceColor",
+              "to": "#B2D33E"
+            },
+            {
+              "type": "flip",
+              "flipX": true,
+              "flipY": false
+            }
+          ]
+        },
+        "scale": 0.1
+      },
+      {
+        "type": "symbol",
+        "x": 25,
+        "y": 6,
+        "alignment": "CENTER",
+        "symbol": "hayakoh:signs/symbols/shapes/diamond_a.png",
+        "texture": {
+          "base": "hayakoh:signs/symbols/shapes/diamond_a.png",
           "processors": [
             {
               "type": "replaceColor",
@@ -226,38 +292,16 @@
       },
       {
         "type": "symbol",
-        "x": 47,
-        "y": 11,
-        "alignment": "CENTER_RIGHT",
-        "symbol": "clicksigns:signs/symbols/shapes/diamond_b.png",
-        "texture": {
-          "base": "clicksigns:signs/symbols/shapes/diamond_b.png",
-          "processors": [
-            {
-              "type": "replaceColor",
-              "to": "#e43182"
-            },
-            {
-              "type": "flip",
-              "flipX": true,
-              "flipY": false
-            }
-          ]
-        },
-        "scale": 0.1
-      },
-      {
-        "type": "symbol",
         "x": 0,
-        "y": 10,
+        "y": 9,
         "alignment": "CENTER_RIGHT",
-        "symbol": "clicksigns:signs/symbols/shapes/diamond_b.png",
+        "symbol": "hayakoh:signs/symbols/shapes/diamond_b.png",
         "texture": {
-          "base": "clicksigns:signs/symbols/shapes/diamond_b.png",
+          "base": "hayakoh:signs/symbols/shapes/diamond_b.png",
           "processors": [
             {
               "type": "replaceColor",
-              "to": "#e43182"
+              "to": "#B2D33E"
             },
             {
               "type": "flip",
@@ -270,12 +314,12 @@
       },
       {
         "type": "symbol",
-        "x": 12,
-        "y": 7,
+        "x": 30,
+        "y": 14,
         "alignment": "CENTER",
-        "symbol": "clicksigns:signs/symbols/shapes/2diamonds_a.png",
+        "symbol": "hayakoh:signs/symbols/shapes/diamond_b.png",
         "texture": {
-          "base": "clicksigns:signs/symbols/shapes/2diamonds_a.png",
+          "base": "hayakoh:signs/symbols/shapes/diamond_b.png",
           "processors": [
             {
               "type": "replaceColor",
@@ -287,60 +331,38 @@
       },
       {
         "type": "symbol",
-        "x": 36,
+        "x": 31,
+        "y": 7,
+        "alignment": "CENTER_RIGHT",
+        "symbol": "hayakoh:signs/symbols/shapes/diamond_b.png",
+        "texture": {
+          "base": "hayakoh:signs/symbols/shapes/diamond_b.png",
+          "processors": [
+            {
+              "type": "replaceColor",
+              "to": "#e43182"
+            },
+            {
+              "type": "flip",
+              "flipX": true,
+              "flipY": false
+            }
+          ]
+        },
+        "scale": 0.1
+      },
+      {
+        "type": "symbol",
+        "x": 2,
         "y": 13,
         "alignment": "CENTER",
-        "symbol": "clicksigns:signs/symbols/shapes/2diamonds_a.png",
+        "symbol": "hayakoh:signs/symbols/shapes/diamond_b.png",
         "texture": {
-          "base": "clicksigns:signs/symbols/shapes/2diamonds_a.png",
+          "base": "hayakoh:signs/symbols/shapes/diamond_b.png",
           "processors": [
             {
               "type": "replaceColor",
-              "to": "#B2D33E"
-            },
-            {
-              "type": "flip",
-              "flipX": true,
-              "flipY": false
-            }
-          ]
-        },
-        "scale": 0.1
-      },
-      {
-        "type": "symbol",
-        "x": 45,
-        "y": 6,
-        "alignment": "CENTER",
-        "symbol": "clicksigns:signs/symbols/shapes/2diamonds_b.png",
-        "texture": {
-          "base": "clicksigns:signs/symbols/shapes/2diamonds_b.png",
-          "processors": [
-            {
-              "type": "replaceColor",
-              "to": "#B2D33E"
-            },
-            {
-              "type": "flip",
-              "flipX": true,
-              "flipY": false
-            }
-          ]
-        },
-        "scale": 0.1
-      },
-      {
-        "type": "symbol",
-        "x": 34,
-        "y": 6,
-        "alignment": "CENTER",
-        "symbol": "clicksigns:signs/symbols/shapes/diamond_a.png",
-        "texture": {
-          "base": "clicksigns:signs/symbols/shapes/diamond_a.png",
-          "processors": [
-            {
-              "type": "replaceColor",
-              "to": "#B2D33E"
+              "to": "#E43182"
             }
           ]
         },
@@ -349,45 +371,11 @@
       {
         "type": "symbol",
         "x": 8,
-        "y": 10,
-        "alignment": "CENTER",
-        "symbol": "clicksigns:signs/symbols/shapes/diamond_a.png",
+        "y": 16,
+        "alignment": "BOTTOM_CENTER",
+        "symbol": "hayakoh:signs/symbols/shapes/diamond_a.png",
         "texture": {
-          "base": "clicksigns:signs/symbols/shapes/diamond_a.png",
-          "processors": [
-            {
-              "type": "replaceColor",
-              "to": "#B2D33E"
-            }
-          ]
-        },
-        "scale": 0.1
-      },
-      {
-        "type": "symbol",
-        "x": 1,
-        "y": 15,
-        "alignment": "CENTER",
-        "symbol": "clicksigns:signs/symbols/shapes/diamond_b.png",
-        "texture": {
-          "base": "clicksigns:signs/symbols/shapes/diamond_b.png",
-          "processors": [
-            {
-              "type": "replaceColor",
-              "to": "#B2D33E"
-            }
-          ]
-        },
-        "scale": 0.1
-      },
-      {
-        "type": "symbol",
-        "x": 43,
-        "y": 13,
-        "alignment": "CENTER",
-        "symbol": "clicksigns:signs/symbols/shapes/diamond_b.png",
-        "texture": {
-          "base": "clicksigns:signs/symbols/shapes/diamond_b.png",
+          "base": "hayakoh:signs/symbols/shapes/diamond_a.png",
           "processors": [
             {
               "type": "replaceColor",

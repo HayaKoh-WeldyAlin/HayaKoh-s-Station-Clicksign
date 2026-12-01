@@ -5,7 +5,7 @@
   },
   "sign": {
     "front": {
-      "base": "clicksigns:signs/tilesets/jrw4/cobaltblue.png",
+      "base": "hayakoh:signs/tilesets/jrw4/cobaltblue.png",
       "processors": [
         {
           "type": "tiler",
@@ -64,9 +64,9 @@
         "x": 3,
         "y": 3,
         "alignment": "CENTER",
-        "symbol": "clicksigns:signs/symbols/arrows/jrw/left.png",
+        "symbol": "hayakoh:signs/symbols/arrows/jrw/left.png",
         "texture": {
-          "base": "clicksigns:signs/symbols/arrows/jrw/left.png",
+          "base": "hayakoh:signs/symbols/arrows/jrw/left.png",
           "processors": [
             {
               "type": "replaceColor",
@@ -81,9 +81,9 @@
         "x": 45,
         "y": 3,
         "alignment": "CENTER",
-        "symbol": "clicksigns:signs/symbols/arrows/jrw/right.png",
+        "symbol": "hayakoh:signs/symbols/arrows/jrw/right.png",
         "texture": {
-          "base": "clicksigns:signs/symbols/arrows/jrw/right.png",
+          "base": "hayakoh:signs/symbols/arrows/jrw/right.png",
           "processors": [
             {
               "type": "replaceColor",
@@ -194,9 +194,9 @@
         "x": 45,
         "y": 13,
         "alignment": "CENTER",
-        "symbol": "clicksigns:signs/symbols/shapes/square.png",
+        "symbol": "hayakoh:signs/symbols/shapes/square.png",
         "texture": {
-          "base": "clicksigns:signs/symbols/shapes/square.png",
+          "base": "hayakoh:signs/symbols/shapes/square.png",
           "processors": [
             {
               "type": "replaceColor",

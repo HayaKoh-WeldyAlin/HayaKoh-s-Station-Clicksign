@@ -1,16 +1,16 @@
 {
   "meta": {
-    "name": "JR西日本〈副駅名あり〉",
+    "name": "JR西日本（短形・副駅名・分岐）",
     "author": "HayaKoh"
   },
   "sign": {
     "front": {
-      "base": "clicksigns:signs/tilesets/jrw/cobaltblue.png",
+      "base": "hayakoh:signs/tilesets/jrw4/grey.png",
       "processors": [
         {
           "type": "tiler",
           "cornerSize": 3,
-          "outputWidth": 48,
+          "outputWidth": 32,
           "outputHeight": 16
         }
       ]
@@ -21,7 +21,7 @@
         {
           "type": "tiler",
           "cornerSize": 4,
-          "outputWidth": 48,
+          "outputWidth": 32,
           "outputHeight": 16
         }
       ]
@@ -29,11 +29,11 @@
     "elements": [
       {
         "type": "text",
-        "x": 24,
-        "y": 12,
+        "x": 16,
+        "y": 14,
         "alignment": "CENTER",
-        "scale": 1.7777778,
-        "text": "桂川",
+        "scale": 0.44444445,
+        "text": "JEANS STATION",
         "style": {
           "color": "foreground",
           "outlineWidth": 1,
@@ -45,11 +45,11 @@
       },
       {
         "type": "text",
-        "x": 24,
-        "y": 8,
+        "x": 16,
+        "y": 11,
         "alignment": "CENTER",
-        "scale": 0.6666667,
-        "text": "〈久世〉",
+        "scale": 1.6666666,
+        "text": "児 島",
         "style": {
           "color": "foreground",
           "outlineWidth": 1,
@@ -61,11 +61,11 @@
       },
       {
         "type": "text",
-        "x": 24,
-        "y": 6,
+        "x": 16,
+        "y": 7,
         "alignment": "CENTER",
         "scale": 0.5555556,
-        "text": "かつらがわ  Katsuragawa",
+        "text": "こじま  Kojima",
         "style": {
           "color": "foreground",
           "outlineWidth": 1,
@@ -78,11 +78,11 @@
       {
         "type": "symbol",
         "x": 3,
-        "y": 2,
-        "alignment": "CENTER",
-        "symbol": "clicksigns:signs/symbols/arrows/jrw/left.png",
+        "y": 4,
+        "alignment": "BOTTOM_CENTER",
+        "symbol": "hayakoh:signs/symbols/arrows/jrw/left.png",
         "texture": {
-          "base": "clicksigns:signs/symbols/arrows/jrw/left.png",
+          "base": "hayakoh:signs/symbols/arrows/jrw/left.png",
           "processors": [
             {
               "type": "replaceColor",
@@ -95,10 +95,10 @@
       {
         "type": "text",
         "x": 6,
-        "y": 2,
-        "alignment": "TOP_RIGHT",
-        "scale": 0.44444445,
-        "text": "にしおおじ",
+        "y": 3,
+        "alignment": "CENTER_RIGHT",
+        "scale": 0.5555556,
+        "text": "かみのちょう",
         "style": {
           "color": "white",
           "outlineWidth": 1,
@@ -111,10 +111,42 @@
       {
         "type": "text",
         "x": 6,
-        "y": 1,
+        "y": 2,
+        "alignment": "BOTTOM_RIGHT",
+        "scale": 0.44444445,
+        "text": "Kaminochō",
+        "style": {
+          "color": "white",
+          "outlineWidth": 1,
+          "paddingX": 2,
+          "paddingY": 1,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "text",
+        "x": 26,
+        "y": 5,
+        "alignment": "BOTTOM_RIGHT",
+        "scale": 0.44444445,
+        "text": "さかいで",
+        "style": {
+          "color": "white",
+          "outlineWidth": 1,
+          "paddingX": 2,
+          "paddingY": 2,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "text",
+        "x": 26,
+        "y": 3,
         "alignment": "CENTER_RIGHT",
         "scale": 0.33333334,
-        "text": "Nishiōji",
+        "text": "Sakaide",
         "style": {
           "color": "white",
           "outlineWidth": 1,
@@ -126,27 +158,11 @@
       },
       {
         "type": "text",
-        "x": 47,
-        "y": 2,
-        "alignment": "TOP_LEFT",
-        "scale": 0.44444445,
-        "text": "むこうまち",
-        "style": {
-          "color": "white",
-          "outlineWidth": 1,
-          "paddingX": 2,
-          "paddingY": 1,
-          "textAlignment": 1,
-          "lineGap": 0
-        }
-      },
-      {
-        "type": "text",
-        "x": 47,
+        "x": 26,
         "y": 1,
-        "alignment": "CENTER_LEFT",
-        "scale": 0.33333334,
-        "text": "Mukōmachi",
+        "alignment": "TOP_RIGHT",
+        "scale": 0.44444445,
+        "text": "うたづ",
         "style": {
           "color": "white",
           "outlineWidth": 1,
@@ -157,29 +173,12 @@
         }
       },
       {
-        "type": "symbol",
-        "x": 45,
-        "y": 13,
-        "alignment": "CENTER",
-        "symbol": "clicksigns:signs/symbols/shapes/square.png",
-        "texture": {
-          "base": "clicksigns:signs/symbols/shapes/square.png",
-          "processors": [
-            {
-              "type": "replaceColor",
-              "to": "#0071BF"
-            }
-          ]
-        },
-        "scale": 0.4
-      },
-      {
         "type": "text",
-        "x": 45,
-        "y": 13,
-        "alignment": "CENTER",
-        "scale": 0.8888889,
-        "text": "京",
+        "x": 26,
+        "y": 0,
+        "alignment": "TOP_RIGHT",
+        "scale": 0.33333334,
+        "text": "Utazu",
         "style": {
           "color": "white",
           "outlineWidth": 1,

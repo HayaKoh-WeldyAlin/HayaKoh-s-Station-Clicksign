@@ -1,15 +1,15 @@
 {
   "meta": {
-    "name": "JR西日本",
+    "name": "JR西日本〈副駅名あり〉",
     "author": "HayaKoh"
   },
   "sign": {
     "front": {
-      "base": "clicksigns:signs/tilesets/jrw/vermillion2.png",
+      "base": "hayakoh:signs/tilesets/jrw/cobaltblue.png",
       "processors": [
         {
           "type": "tiler",
-          "cornerSize": 4,
+          "cornerSize": 3,
           "outputWidth": 48,
           "outputHeight": 16
         }
@@ -30,10 +30,26 @@
       {
         "type": "text",
         "x": 24,
-        "y": 11,
+        "y": 12,
         "alignment": "CENTER",
-        "scale": 2.1111112,
-        "text": "天王寺",
+        "scale": 1.7777778,
+        "text": "桂川",
+        "style": {
+          "color": "foreground",
+          "outlineWidth": 1,
+          "paddingX": 2,
+          "paddingY": 1,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "text",
+        "x": 24,
+        "y": 8,
+        "alignment": "CENTER",
+        "scale": 0.6666667,
+        "text": "〈久世〉",
         "style": {
           "color": "foreground",
           "outlineWidth": 1,
@@ -48,8 +64,8 @@
         "x": 24,
         "y": 6,
         "alignment": "CENTER",
-        "scale": 0.6666667,
-        "text": "てんのうじ  Tennōji",
+        "scale": 0.5555556,
+        "text": "かつらがわ  Katsuragawa",
         "style": {
           "color": "foreground",
           "outlineWidth": 1,
@@ -61,12 +77,12 @@
       },
       {
         "type": "symbol",
-        "x": 45,
+        "x": 3,
         "y": 2,
         "alignment": "CENTER",
-        "symbol": "clicksigns:signs/symbols/arrows/jrw/right.png",
+        "symbol": "hayakoh:signs/symbols/arrows/jrw/left.png",
         "texture": {
-          "base": "clicksigns:signs/symbols/arrows/jrw/right.png",
+          "base": "hayakoh:signs/symbols/arrows/jrw/left.png",
           "processors": [
             {
               "type": "replaceColor",
@@ -78,11 +94,11 @@
       },
       {
         "type": "text",
-        "x": 1,
+        "x": 6,
         "y": 2,
         "alignment": "TOP_RIGHT",
         "scale": 0.44444445,
-        "text": "てらだちょう",
+        "text": "にしおおじ",
         "style": {
           "color": "white",
           "outlineWidth": 1,
@@ -94,11 +110,11 @@
       },
       {
         "type": "text",
-        "x": 1,
+        "x": 6,
         "y": 1,
         "alignment": "CENTER_RIGHT",
         "scale": 0.33333334,
-        "text": "Teradachō",
+        "text": "Nishiōji",
         "style": {
           "color": "white",
           "outlineWidth": 1,
@@ -110,11 +126,11 @@
       },
       {
         "type": "text",
-        "x": 42,
+        "x": 47,
         "y": 2,
         "alignment": "TOP_LEFT",
         "scale": 0.44444445,
-        "text": "てんのうじ",
+        "text": "むこうまち",
         "style": {
           "color": "white",
           "outlineWidth": 1,
@@ -126,11 +142,11 @@
       },
       {
         "type": "text",
-        "x": 42,
+        "x": 47,
         "y": 1,
         "alignment": "CENTER_LEFT",
         "scale": 0.33333334,
-        "text": "Tennōji",
+        "text": "Mukōmachi",
         "style": {
           "color": "white",
           "outlineWidth": 1,
@@ -145,9 +161,9 @@
         "x": 45,
         "y": 13,
         "alignment": "CENTER",
-        "symbol": "clicksigns:signs/symbols/shapes/square.png",
+        "symbol": "hayakoh:signs/symbols/shapes/square.png",
         "texture": {
-          "base": "clicksigns:signs/symbols/shapes/square.png",
+          "base": "hayakoh:signs/symbols/shapes/square.png",
           "processors": [
             {
               "type": "replaceColor",
@@ -163,7 +179,7 @@
         "y": 13,
         "alignment": "CENTER",
         "scale": 0.8888889,
-        "text": "阪",
+        "text": "京",
         "style": {
           "color": "white",
           "outlineWidth": 1,
