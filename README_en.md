@@ -1,7 +1,7 @@
 # HayaKoh’s Station Clicksign
 An expansion resource pack adding station signs for the ClickSignsMod in Minecraft
 
-Modrinthページは[こちら](https://modrinth.com/resourcepack/hayakohs-station-clicksign)
+Modrinth is [here](https://modrinth.com/resourcepack/hayakohs-station-clicksign)
 
 ## ℹ️Informationℹ️
 This README is in English.
