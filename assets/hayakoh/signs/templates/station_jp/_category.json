@@ -1,3 +1,5 @@
 {
-  "name": "Station Signs JP"
+  "name": {
+    "translate": "hayakoh.pack.templates.station_jp"
+  }
 }

@@ -25,7 +25,7 @@ https://github.com/HayaKoh-WeldyAlin/HayaKoh-s-Station-Clicksign/blob/main/READM
 
 ## 特徴
 日本国内の駅名標をMinecraft内で再現することを目的に作成しました。
-現在は以下の1種類が利用できます。
+現在は以下の2種類（矢印差分などを除く）の系統が利用できます。
 なお、以下に記載がない場合でも以下のタイルを流用して別事業者の駅名標が作れる場合があります。
 
 - JR西日本（矢印、路線色の差分あり）
@@ -43,9 +43,9 @@ GuithubのIssuesかPull requestsに投げていただければ対応する場合
 十分な需要があれば、多言語対応も検討するかもしれません。
 
 ## 宣伝
-![HayaKoh's Road Clicksignのアイコン](https://github.com/HayaKoh-WeldyAlin/HayaKoh-s-Road-Clicksign/blob/main/pack.png)
+![HayaKoh’s Road Clicksignのアイコン](https://github.com/HayaKoh-WeldyAlin/HayaKoh-s-Road-Clicksign/blob/main/pack.png)
 
-道路標識が再現したい方はHayaKoh's Road Clicksignをご利用ください。
+道路標識が再現したい方はHayaKoh’s Road Clicksignをご利用ください。
 
 ↓詳しくはこちらから
 

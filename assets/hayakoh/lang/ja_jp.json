@@ -1,0 +1,24 @@
+{
+  "hayakoh.pack.name": "HayaKoh",
+  "hayakoh.pack.description": "HayaKoh作成の看板パック。",
+
+  "hayakoh.pack.tilesets.jrw": "JR西日本",
+  "hayakoh.pack.tilesets.jrw4": "JR西日本（四言語表示用）",
+
+  "hayakoh.pack.templates.station_jp": "日本の駅名標",
+  "hayakoh.pack.templates.station_jp.jre_tokyo": "JR東日本 東京駅（山手線）",
+  "hayakoh.pack.templates.station_jp.jre_nakano": "JR東日本 中野駅（中央緩行線・東京メトロ東西線）",
+  "hayakoh.pack.templates.station_jp.jre_shiojiri": "JR東日本 塩尻駅（中央本線・篠ノ井線・JR東海）",
+  "hayakoh.pack.templates.station_jp.jrw_kyoto": "JR西日本 京都駅（京都線）",
+  "hayakoh.pack.templates.station_jp.jrw_tennoji": "JR西日本 天王寺駅（大阪環状線）",
+  "hayakoh.pack.templates.station_jp.jrw_katsuragawa": "JR西日本 桂川駅",
+  "hayakoh.pack.templates.station_jp.jrw_kojima": "JR西日本 児島駅",
+  "hayakoh.pack.templates.station_jp.irishikawa_kagaonsen": "IRいしかわ鉄道 加賀温泉駅",
+  "hayakoh.pack.templates.station_jp.hapiline_fukui": "ハピラインふくい 福井駅",
+  "hayakoh.pack.templates.station_jp.hapiline_takefu": "ハピラインふくい 武生駅",
+
+  "hayakoh.pack.symbols.shapes": "図形",
+  "hayakoh.pack.symbols.arrows.jre": "矢印（JR東日本）",
+  "hayakoh.pack.symbols.arrows.jrw": "矢印（JR西日本）"
+}
+

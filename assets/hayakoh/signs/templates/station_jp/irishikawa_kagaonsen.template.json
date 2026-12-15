@@ -1,11 +1,13 @@
 {
   "meta": {
-    "name": "JR西日本〈副駅名あり〉",
+    "name": {
+      "translate": "hayakoh.pack.templates.station_jp.irishikawa_kagaonsen"
+    },
     "author": "HayaKoh"
   },
   "sign": {
     "front": {
-      "base": "hayakoh:signs/tilesets/jrw/cobaltblue.png",
+      "base": "hayakoh:signs/tilesets/jrw/cyan.png",
       "processors": [
         {
           "type": "tiler",
@@ -30,26 +32,10 @@
       {
         "type": "text",
         "x": 24,
-        "y": 12,
+        "y": 11,
         "alignment": "CENTER",
         "scale": 1.7777778,
-        "text": "桂川",
-        "style": {
-          "color": "foreground",
-          "outlineWidth": 1,
-          "paddingX": 2,
-          "paddingY": 1,
-          "textAlignment": 1,
-          "lineGap": 0
-        }
-      },
-      {
-        "type": "text",
-        "x": 24,
-        "y": 8,
-        "alignment": "CENTER",
-        "scale": 0.6666667,
-        "text": "〈久世〉",
+        "text": "加賀温泉",
         "style": {
           "color": "foreground",
           "outlineWidth": 1,
@@ -63,9 +49,25 @@
         "type": "text",
         "x": 24,
         "y": 6,
+        "alignment": "TOP_CENTER",
+        "scale": 0.44444445,
+        "text": "かがおんせん",
+        "style": {
+          "color": "foreground",
+          "outlineWidth": 1,
+          "paddingX": 2,
+          "paddingY": 1,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "text",
+        "x": 24,
+        "y": 5,
         "alignment": "CENTER",
         "scale": 0.5555556,
-        "text": "かつらがわ  Katsuragawa",
+        "text": "Kagaonsen",
         "style": {
           "color": "foreground",
           "outlineWidth": 1,
@@ -98,7 +100,7 @@
         "y": 2,
         "alignment": "TOP_RIGHT",
         "scale": 0.44444445,
-        "text": "にしおおじ",
+        "text": "だいしょうじ",
         "style": {
           "color": "white",
           "outlineWidth": 1,
@@ -114,7 +116,7 @@
         "y": 1,
         "alignment": "CENTER_RIGHT",
         "scale": 0.33333334,
-        "text": "Nishiōji",
+        "text": "Daishōji",
         "style": {
           "color": "white",
           "outlineWidth": 1,
@@ -126,11 +128,11 @@
       },
       {
         "type": "text",
-        "x": 47,
+        "x": 40,
         "y": 2,
-        "alignment": "TOP_LEFT",
+        "alignment": "TOP_RIGHT",
         "scale": 0.44444445,
-        "text": "むこうまち",
+        "text": "いぶりはし",
         "style": {
           "color": "white",
           "outlineWidth": 1,
@@ -142,44 +144,11 @@
       },
       {
         "type": "text",
-        "x": 47,
+        "x": 40,
         "y": 1,
-        "alignment": "CENTER_LEFT",
+        "alignment": "CENTER_RIGHT",
         "scale": 0.33333334,
-        "text": "Mukōmachi",
-        "style": {
-          "color": "white",
-          "outlineWidth": 1,
-          "paddingX": 2,
-          "paddingY": 1,
-          "textAlignment": 1,
-          "lineGap": 0
-        }
-      },
-      {
-        "type": "symbol",
-        "x": 45,
-        "y": 13,
-        "alignment": "CENTER",
-        "symbol": "hayakoh:signs/symbols/shapes/square.png",
-        "texture": {
-          "base": "hayakoh:signs/symbols/shapes/square.png",
-          "processors": [
-            {
-              "type": "replaceColor",
-              "to": "#0071BF"
-            }
-          ]
-        },
-        "scale": 0.4
-      },
-      {
-        "type": "text",
-        "x": 45,
-        "y": 13,
-        "alignment": "CENTER",
-        "scale": 0.8888889,
-        "text": "京",
+        "text": "Iburihashi",
         "style": {
           "color": "white",
           "outlineWidth": 1,

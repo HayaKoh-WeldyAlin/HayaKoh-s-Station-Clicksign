@@ -22,7 +22,7 @@ Please download it from the link below.
 
 ## Features
 This was created with the aim of recreating station name signs found within Japan in Minecraft.
-Currently, the following single type is available.
+Currently, the following 2 types (exclude the number of differences such as arrows) are available.
 Even if not listed below, it may be possible to use the tiles listed below to create station name signs for other operators.
 
 - JR West (Variations in arrows shapes and line colors)
@@ -40,9 +40,9 @@ If you submit your request via GitHub Issues or Pull Requests, I may be able to 
 If there is enough demand, I might address multilingual support.
 
 ## Promotion
-![HayaKoh's Road Clicksign icon](https://github.com/HayaKoh-WeldyAlin/HayaKoh-s-Road-Clicksign/blob/main/pack.png)
+![HayaKoh’s Road Clicksign icon](https://github.com/HayaKoh-WeldyAlin/HayaKoh-s-Road-Clicksign/blob/main/pack.png)
 
-If you would like to recreate road signs, please use HayaKoh's Road Clicksign.
+If you would like to recreate road signs, please use HayaKoh’s Road Clicksign.
 
 ↓Click here for more details
 

@@ -1,6 +1,8 @@
 {
   "meta": {
-    "name": "JR東日本",
+    "name": {
+      "translate": "hayakoh.pack.templates.station_jp.jre_nakano"
+    },
     "author": "HayaKoh"
   },
   "sign": {
@@ -39,7 +41,7 @@
             {
               "type": "tiler",
               "cornerSize": 0,
-              "outputWidth": 88,
+              "outputWidth": 60,
               "outputHeight": 6
             },
             {
@@ -53,12 +55,31 @@
       },
       {
         "type": "symbol",
+        "x": 29,
+        "y": 5,
+        "alignment": "CENTER",
+        "symbol": "hayakoh:signs/symbols/arrows/jre/linecolor.png",
+        "texture": {
+          "base": "hayakoh:signs/symbols/arrows/jre/linecolor.png",
+          "processors": [
+            {
+              "type": "tiler",
+              "cornerSize": 0,
+              "outputWidth": 22,
+              "outputHeight": 6
+            }
+          ]
+        },
+        "scale": 0.4
+      },
+      {
+        "type": "symbol",
         "x": 40,
         "y": 5,
         "alignment": "CENTER",
-        "symbol": "hayakoh:signs/symbols/arrows/jre/right.png",
+        "symbol": "hayakoh:signs/symbols/arrows/jre/forked_right.png",
         "texture": {
-          "base": "hayakoh:signs/symbols/arrows/jre/right.png",
+          "base": "hayakoh:signs/symbols/arrows/jre/forked_right.png",
           "processors": []
         },
         "scale": 0.4
@@ -74,7 +95,8 @@
           "processors": [
             {
               "type": "replaceColor",
-              "to": "#b2d33e"
+              "to": "#fcc900",
+              "from": "#00a468"
             }
           ]
         },
@@ -86,7 +108,7 @@
         "y": 12,
         "alignment": "CENTER",
         "scale": 1.7777778,
-        "text": "東   京",
+        "text": "中   野",
         "style": {
           "color": "foreground",
           "outlineWidth": 1,
@@ -102,7 +124,7 @@
         "y": 8,
         "alignment": "CENTER",
         "scale": 0.6666667,
-        "text": "とうきょう",
+        "text": "な か の",
         "style": {
           "color": "foreground",
           "outlineWidth": 1,
@@ -118,94 +140,12 @@
         "y": 2,
         "alignment": "CENTER",
         "scale": 0.6666667,
-        "text": "Tōkyō",
+        "text": "Nakano",
         "style": {
           "color": "foreground",
           "outlineWidth": 1,
           "paddingX": 2,
           "paddingY": 1,
-          "textAlignment": 1,
-          "lineGap": 0
-        }
-      },
-      {
-        "type": "text",
-        "x": 32,
-        "y": 14,
-        "alignment": "BOTTOM_RIGHT",
-        "scale": 0.5555556,
-        "text": "东京\n도쿄",
-        "style": {
-          "color": "foreground",
-          "outlineWidth": 1,
-          "paddingX": 2,
-          "paddingY": 1,
-          "textAlignment": 1,
-          "lineGap": 0
-        }
-      },
-      {
-        "type": "symbol",
-        "x": 45,
-        "y": 13,
-        "alignment": "CENTER",
-        "symbol": "hayakoh:signs/symbols/shapes/square.png",
-        "texture": {
-          "base": "hayakoh:signs/symbols/shapes/square.png",
-          "processors": [
-            {
-              "type": "replaceColor",
-              "to": "foreground"
-            }
-          ]
-        },
-        "scale": 0.3
-      },
-      {
-        "type": "text",
-        "x": 45,
-        "y": 13,
-        "alignment": "CENTER",
-        "scale": 0.6666667,
-        "text": "区",
-        "style": {
-          "color": "white",
-          "outlineWidth": 1,
-          "paddingX": 2,
-          "paddingY": 1,
-          "textAlignment": 1,
-          "lineGap": 0
-        }
-      },
-      {
-        "type": "symbol",
-        "x": 42,
-        "y": 13,
-        "alignment": "CENTER",
-        "symbol": "hayakoh:signs/symbols/shapes/square_border.png",
-        "texture": {
-          "base": "hayakoh:signs/symbols/shapes/square_border.png",
-          "processors": [
-            {
-              "type": "replaceColor",
-              "to": "foreground"
-            }
-          ]
-        },
-        "scale": 0.3
-      },
-      {
-        "type": "text",
-        "x": 42,
-        "y": 13,
-        "alignment": "CENTER",
-        "scale": 0.6666667,
-        "text": "山",
-        "style": {
-          "color": "foreground",
-          "outlineWidth": 1,
-          "paddingX": 0,
-          "paddingY": 0,
           "textAlignment": 1,
           "lineGap": 0
         }
@@ -216,7 +156,7 @@
         "y": 5,
         "alignment": "CENTER_RIGHT",
         "scale": 0.5555556,
-        "text": "神田",
+        "text": "高円寺",
         "style": {
           "color": "white",
           "outlineWidth": 1,
@@ -232,7 +172,7 @@
         "y": 4,
         "alignment": "BOTTOM_RIGHT",
         "scale": 0.33333334,
-        "text": "Kanda",
+        "text": "Kōenji",
         "style": {
           "color": "foreground",
           "backgroundColor": "none",
@@ -245,13 +185,14 @@
       },
       {
         "type": "text",
-        "x": 43,
-        "y": 5,
-        "alignment": "CENTER_LEFT",
-        "scale": 0.6666667,
-        "text": "有楽町",
+        "x": 45,
+        "y": 6,
+        "alignment": "TOP_LEFT",
+        "scale": 0.5555556,
+        "text": "東中野",
         "style": {
           "color": "white",
+          "backgroundColor": "none",
           "outlineWidth": 1,
           "paddingX": 0,
           "paddingY": 2,
@@ -261,17 +202,68 @@
       },
       {
         "type": "text",
-        "x": 44,
-        "y": 4,
+        "x": 45,
+        "y": 7,
         "alignment": "BOTTOM_LEFT",
         "scale": 0.33333334,
-        "text": "Yūrakuchō",
+        "text": "Higashi-Nakano",
         "style": {
           "color": "foreground",
           "backgroundColor": "none",
           "outlineWidth": 1,
           "paddingX": 0,
-          "paddingY": 1,
+          "paddingY": 5,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "text",
+        "x": 39,
+        "y": 4,
+        "alignment": "BOTTOM_LEFT",
+        "scale": 0.5555556,
+        "text": "落合",
+        "style": {
+          "color": "white",
+          "backgroundColor": "none",
+          "outlineWidth": 1,
+          "paddingX": 0,
+          "paddingY": 2,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "text",
+        "x": 47,
+        "y": 3,
+        "alignment": "BOTTOM_LEFT",
+        "scale": 0.33333334,
+        "text": "（地下鉄東西線）",
+        "style": {
+          "color": "white",
+          "backgroundColor": "none",
+          "outlineWidth": 1,
+          "paddingX": 2,
+          "paddingY": 0,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "text",
+        "x": 46,
+        "y": 2,
+        "alignment": "BOTTOM_LEFT",
+        "scale": 0.33333334,
+        "text": "Ochiai (Subway Tōzai Line)",
+        "style": {
+          "color": "foreground",
+          "backgroundColor": "none",
+          "outlineWidth": 1,
+          "paddingX": 0,
+          "paddingY": 3,
           "textAlignment": 1,
           "lineGap": 0
         }

@@ -1,6 +1,8 @@
 {
   "meta": {
-    "name": "JR西日本",
+    "name": {
+      "translate": "hayakoh.pack.templates.station_jp.jrw_tennoji"
+    },
     "author": "HayaKoh"
   },
   "sign": {

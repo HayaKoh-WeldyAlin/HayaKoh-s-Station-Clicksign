@@ -1,5 +1,7 @@
 {
-  "name": "Shapes",
+  "name": {
+    "translate": "hayakoh.pack.symbols.shapes"
+  },
   "default": {
     "texture": {
       "processors": [

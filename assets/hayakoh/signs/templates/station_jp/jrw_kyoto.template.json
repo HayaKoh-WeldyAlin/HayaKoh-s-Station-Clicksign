@@ -1,6 +1,8 @@
 {
   "meta": {
-    "name": "JR西日本（4言語対応）",
+    "name": {
+      "translate": "hayakoh.pack.templates.station_jp.jrw_kyoto"
+    },
     "author": "HayaKoh"
   },
   "sign": {

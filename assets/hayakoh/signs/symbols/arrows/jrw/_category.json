@@ -1,5 +1,7 @@
 {
-  "name": "矢印（JR西日本）",
+  "name": {
+    "translate": "hayakoh.pack.symbols.arrows.jrw"
+  },
   "priority": 10,
   "default": {
     "defaultScale": 0.3,

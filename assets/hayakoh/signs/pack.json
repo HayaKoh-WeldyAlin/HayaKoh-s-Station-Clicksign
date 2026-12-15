@@ -1,0 +1,10 @@
+{
+  "name": {
+    "translate": "hayakoh.pack.name"
+  },
+  "author": "HayaKoh",
+  "description": {
+    "translate": "hayakoh.pack.description"
+  },
+  "icon": "hayakoh:signs/pack_icon.png"
+}

@@ -1,5 +1,7 @@
 {
-  "name": "JR西日本",
+  "name": {
+    "translate": "hayakoh.pack.tilesets.jrw"
+  },
   "default": {
     "cornerSize": 4,
     "colors": {

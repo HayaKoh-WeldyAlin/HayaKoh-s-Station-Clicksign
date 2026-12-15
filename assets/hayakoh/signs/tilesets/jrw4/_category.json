@@ -1,5 +1,7 @@
 {
-  "name": "JR西日本（四言語表示用）",
+  "name": {
+    "translate": "hayakoh.pack.tilesets.jrw4"
+  },
   "default": {
     "cornerSize": 5,
     "colors": {
