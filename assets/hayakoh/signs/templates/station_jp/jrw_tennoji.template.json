@@ -5,26 +5,45 @@
     },
     "author": "HayaKoh"
   },
-  "sign": {
+    "sign": {
     "front": {
-      "base": "hayakoh:signs/tilesets/jrw/vermillion2.png",
+      "base": "hayakoh:signs/tilesets/jrw/jrw.png",
       "processors": [
         {
           "type": "tiler",
-          "cornerSize": 4,
+          "insets": {
+            "uniform": 0
+          },
           "outputWidth": 48,
-          "outputHeight": 16
+          "outputHeight": 16,
+          "tileHorizontal": true,
+          "tileVertical": false
+        },
+        {
+          "type": "replaceColor",
+          "to": "#e92f44",
+          "from": "#0071bf"
+        },
+        {
+          "type": "replaceColor",
+          "to": "#000000",
+          "from": "#ffffff"
         }
-      ]
+      ],
+      "parent": "hayakoh:signs/tilesets/jrw/jrw_vermillion_black"
     },
     "back": {
       "base": "clicksigns:signs/tilesets/backs/back.png",
       "processors": [
         {
           "type": "tiler",
-          "cornerSize": 4,
+          "insets": {
+            "uniform": 4
+          },
           "outputWidth": 48,
-          "outputHeight": 16
+          "outputHeight": 16,
+          "tileHorizontal": true,
+          "tileVertical": true
         }
       ]
     },
@@ -66,13 +85,12 @@
         "x": 45,
         "y": 2,
         "alignment": "CENTER",
-        "symbol": "hayakoh:signs/symbols/arrows/jrw/right.png",
         "texture": {
           "base": "hayakoh:signs/symbols/arrows/jrw/right.png",
           "processors": [
             {
               "type": "replaceColor",
-              "to": "white"
+              "to": "foreground_colored"
             }
           ]
         },
@@ -86,7 +104,7 @@
         "scale": 0.44444445,
         "text": "てらだちょう",
         "style": {
-          "color": "white",
+          "color": "foreground_colored",
           "outlineWidth": 1,
           "paddingX": 2,
           "paddingY": 1,
@@ -102,7 +120,7 @@
         "scale": 0.33333334,
         "text": "Teradachō",
         "style": {
-          "color": "white",
+          "color": "foreground_colored",
           "outlineWidth": 1,
           "paddingX": 2,
           "paddingY": 1,
@@ -118,7 +136,7 @@
         "scale": 0.44444445,
         "text": "てんのうじ",
         "style": {
-          "color": "white",
+          "color": "foreground_colored",
           "outlineWidth": 1,
           "paddingX": 2,
           "paddingY": 1,
@@ -134,7 +152,7 @@
         "scale": 0.33333334,
         "text": "Tennōji",
         "style": {
-          "color": "white",
+          "color": "foreground_colored",
           "outlineWidth": 1,
           "paddingX": 2,
           "paddingY": 1,
@@ -147,7 +165,6 @@
         "x": 45,
         "y": 13,
         "alignment": "CENTER",
-        "symbol": "hayakoh:signs/symbols/shapes/square.png",
         "texture": {
           "base": "hayakoh:signs/symbols/shapes/square.png",
           "processors": [

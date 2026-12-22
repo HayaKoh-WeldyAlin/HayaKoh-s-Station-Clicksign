@@ -7,24 +7,38 @@
   },
   "sign": {
     "front": {
-      "base": "hayakoh:signs/tilesets/jrw/pink.png",
+      "base": "hayakoh:signs/tilesets/jrw/jrw.png",
       "processors": [
         {
           "type": "tiler",
-          "cornerSize": 3,
+          "insets": {
+            "uniform": 0
+          },
           "outputWidth": 48,
-          "outputHeight": 16
+          "outputHeight": 16,
+          "tileHorizontal": true,
+          "tileVertical": false
+        },
+        {
+          "type": "replaceColor",
+          "to": "#e43182",
+          "from": "#0071bf"
         }
-      ]
+      ],
+      "parent": "hayakoh:signs/tilesets/jrw/jrw_pink"
     },
     "back": {
       "base": "clicksigns:signs/tilesets/backs/back.png",
       "processors": [
         {
           "type": "tiler",
-          "cornerSize": 4,
+          "insets": {
+            "uniform": 4
+          },
           "outputWidth": 48,
-          "outputHeight": 16
+          "outputHeight": 16,
+          "tileHorizontal": true,
+          "tileVertical": true
         }
       ]
     },
@@ -82,15 +96,15 @@
         "x": 3,
         "y": 2,
         "alignment": "CENTER",
-        "symbol": "hayakoh:signs/symbols/arrows/jrw/left_triangle.png",
         "texture": {
-          "base": "hayakoh:signs/symbols/arrows/jrw/left_triangle.png",
+          "base": "hayakoh:signs/symbols/arrows/jrw/triangle/left.png",
           "processors": [
             {
               "type": "replaceColor",
-              "to": "white"
+              "to": "foreground_colored"
             }
-          ]
+          ],
+          "parent": "hayakoh:signs/symbols/arrows/jrw/triangle/left"
         },
         "scale": 0.3
       },
@@ -99,15 +113,15 @@
         "x": 45,
         "y": 2,
         "alignment": "CENTER",
-        "symbol": "hayakoh:signs/symbols/arrows/jrw/right_triangle.png",
         "texture": {
-          "base": "hayakoh:signs/symbols/arrows/jrw/right_triangle.png",
+          "base": "hayakoh:signs/symbols/arrows/jrw/triangle/right.png",
           "processors": [
             {
               "type": "replaceColor",
-              "to": "white"
+              "to": "foreground_colored"
             }
-          ]
+          ],
+          "parent": "hayakoh:signs/symbols/arrows/jrw/triangle/right"
         },
         "scale": 0.3
       },
@@ -119,7 +133,7 @@
         "scale": 0.44444445,
         "text": "もりた",
         "style": {
-          "color": "white",
+          "color": "foreground_colored",
           "outlineWidth": 1,
           "paddingX": 2,
           "paddingY": 1,
@@ -135,7 +149,7 @@
         "scale": 0.33333334,
         "text": "Morita",
         "style": {
-          "color": "white",
+          "color": "foreground_colored",
           "outlineWidth": 1,
           "paddingX": 2,
           "paddingY": 1,
@@ -151,7 +165,7 @@
         "scale": 0.44444445,
         "text": "えちぜんはなんどう",
         "style": {
-          "color": "white",
+          "color": "foreground_colored",
           "outlineWidth": 1,
           "paddingX": 2,
           "paddingY": 1,
@@ -167,7 +181,7 @@
         "scale": 0.33333334,
         "text": "Echizen-Hanandō",
         "style": {
-          "color": "white",
+          "color": "foreground_colored",
           "outlineWidth": 1,
           "paddingX": 2,
           "paddingY": 1,
@@ -180,7 +194,6 @@
         "x": 40,
         "y": 10,
         "alignment": "CENTER",
-        "symbol": "hayakoh:signs/symbols/shapes/6diamonds.png",
         "texture": {
           "base": "hayakoh:signs/symbols/shapes/6diamonds.png",
           "processors": [
@@ -197,7 +210,6 @@
         "x": 5,
         "y": 7,
         "alignment": "CENTER",
-        "symbol": "hayakoh:signs/symbols/shapes/4diamonds.png",
         "texture": {
           "base": "hayakoh:signs/symbols/shapes/4diamonds.png",
           "processors": [
@@ -214,7 +226,6 @@
         "x": 13,
         "y": 13,
         "alignment": "CENTER",
-        "symbol": "hayakoh:signs/symbols/shapes/diamond_b.png",
         "texture": {
           "base": "hayakoh:signs/symbols/shapes/diamond_b.png",
           "processors": [
@@ -231,7 +242,6 @@
         "x": 47,
         "y": 11,
         "alignment": "CENTER_RIGHT",
-        "symbol": "hayakoh:signs/symbols/shapes/diamond_b.png",
         "texture": {
           "base": "hayakoh:signs/symbols/shapes/diamond_b.png",
           "processors": [
@@ -253,7 +263,6 @@
         "x": 0,
         "y": 10,
         "alignment": "CENTER_RIGHT",
-        "symbol": "hayakoh:signs/symbols/shapes/diamond_b.png",
         "texture": {
           "base": "hayakoh:signs/symbols/shapes/diamond_b.png",
           "processors": [
@@ -275,7 +284,6 @@
         "x": 12,
         "y": 7,
         "alignment": "CENTER",
-        "symbol": "hayakoh:signs/symbols/shapes/2diamonds_a.png",
         "texture": {
           "base": "hayakoh:signs/symbols/shapes/2diamonds_a.png",
           "processors": [
@@ -292,7 +300,6 @@
         "x": 36,
         "y": 13,
         "alignment": "CENTER",
-        "symbol": "hayakoh:signs/symbols/shapes/2diamonds_a.png",
         "texture": {
           "base": "hayakoh:signs/symbols/shapes/2diamonds_a.png",
           "processors": [
@@ -314,7 +321,6 @@
         "x": 45,
         "y": 6,
         "alignment": "CENTER",
-        "symbol": "hayakoh:signs/symbols/shapes/2diamonds_b.png",
         "texture": {
           "base": "hayakoh:signs/symbols/shapes/2diamonds_b.png",
           "processors": [
@@ -336,7 +342,6 @@
         "x": 34,
         "y": 6,
         "alignment": "CENTER",
-        "symbol": "hayakoh:signs/symbols/shapes/diamond_a.png",
         "texture": {
           "base": "hayakoh:signs/symbols/shapes/diamond_a.png",
           "processors": [
@@ -353,7 +358,6 @@
         "x": 8,
         "y": 10,
         "alignment": "CENTER",
-        "symbol": "hayakoh:signs/symbols/shapes/diamond_a.png",
         "texture": {
           "base": "hayakoh:signs/symbols/shapes/diamond_a.png",
           "processors": [
@@ -370,7 +374,6 @@
         "x": 1,
         "y": 15,
         "alignment": "CENTER",
-        "symbol": "hayakoh:signs/symbols/shapes/diamond_b.png",
         "texture": {
           "base": "hayakoh:signs/symbols/shapes/diamond_b.png",
           "processors": [
@@ -387,7 +390,6 @@
         "x": 43,
         "y": 13,
         "alignment": "CENTER",
-        "symbol": "hayakoh:signs/symbols/shapes/diamond_b.png",
         "texture": {
           "base": "hayakoh:signs/symbols/shapes/diamond_b.png",
           "processors": [

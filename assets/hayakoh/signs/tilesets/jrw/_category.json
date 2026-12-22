@@ -3,9 +3,13 @@
     "translate": "hayakoh.pack.tilesets.jrw"
   },
   "default": {
-    "cornerSize": 4,
-    "colors": {
-      "foreground": "black"
-    }
+    "preset": "hayakoh:signs/presets/jrw_colors",
+    "processors": [
+      {
+        "type": "tiler",
+        "insets": {},
+        "tileVertical": false
+      }
+    ]
   }
 }

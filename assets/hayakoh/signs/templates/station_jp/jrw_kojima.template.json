@@ -7,24 +7,38 @@
   },
   "sign": {
     "front": {
-      "base": "hayakoh:signs/tilesets/jrw4/grey.png",
+      "base": "hayakoh:signs/tilesets/jrw/wide/jrw_wide.png",
       "processors": [
         {
           "type": "tiler",
-          "cornerSize": 3,
+          "insets": {
+            "uniform": 0
+          },
           "outputWidth": 32,
-          "outputHeight": 16
+          "outputHeight": 16,
+          "tileHorizontal": true,
+          "tileVertical": false
+        },
+        {
+          "type": "replaceColor",
+          "to": "#646464",
+          "from": "#0071bf"
         }
-      ]
+      ],
+      "parent": "hayakoh:signs/tilesets/jrw/wide/jrw_wide_grey"
     },
     "back": {
       "base": "clicksigns:signs/tilesets/backs/back.png",
       "processors": [
         {
           "type": "tiler",
-          "cornerSize": 4,
+          "insets": {
+            "uniform": 4
+          },
           "outputWidth": 32,
-          "outputHeight": 16
+          "outputHeight": 16,
+          "tileHorizontal": true,
+          "tileVertical": true
         }
       ]
     },
@@ -82,13 +96,12 @@
         "x": 3,
         "y": 4,
         "alignment": "BOTTOM_CENTER",
-        "symbol": "hayakoh:signs/symbols/arrows/jrw/left.png",
         "texture": {
           "base": "hayakoh:signs/symbols/arrows/jrw/left.png",
           "processors": [
             {
               "type": "replaceColor",
-              "to": "white"
+              "to": "foreground_colored"
             }
           ]
         },
@@ -102,7 +115,7 @@
         "scale": 0.5555556,
         "text": "かみのちょう",
         "style": {
-          "color": "white",
+          "color": "foreground_colored",
           "outlineWidth": 1,
           "paddingX": 2,
           "paddingY": 1,
@@ -118,7 +131,7 @@
         "scale": 0.44444445,
         "text": "Kaminochō",
         "style": {
-          "color": "white",
+          "color": "foreground_colored",
           "outlineWidth": 1,
           "paddingX": 2,
           "paddingY": 1,
@@ -134,7 +147,7 @@
         "scale": 0.44444445,
         "text": "さかいで",
         "style": {
-          "color": "white",
+          "color": "foreground_colored",
           "outlineWidth": 1,
           "paddingX": 2,
           "paddingY": 2,
@@ -150,7 +163,7 @@
         "scale": 0.33333334,
         "text": "Sakaide",
         "style": {
-          "color": "white",
+          "color": "foreground_colored",
           "outlineWidth": 1,
           "paddingX": 2,
           "paddingY": 1,
@@ -166,7 +179,7 @@
         "scale": 0.44444445,
         "text": "うたづ",
         "style": {
-          "color": "white",
+          "color": "foreground_colored",
           "outlineWidth": 1,
           "paddingX": 2,
           "paddingY": 1,
@@ -182,7 +195,7 @@
         "scale": 0.33333334,
         "text": "Utazu",
         "style": {
-          "color": "white",
+          "color": "foreground_colored",
           "outlineWidth": 1,
           "paddingX": 2,
           "paddingY": 1,

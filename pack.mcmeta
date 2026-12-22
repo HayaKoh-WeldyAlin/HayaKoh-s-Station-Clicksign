@@ -1,6 +1,8 @@
 {
     "pack": {
-        "description": "Clicksignで駅看板を追加する by HayaKoh",
+        "description": {
+            "translate": "pack.hayakoh.station.description"
+        },
         "pack_format": 15,
         "supported_formats": {
           "min_inclusive": 15,

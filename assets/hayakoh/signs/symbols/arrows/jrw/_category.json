@@ -9,7 +9,7 @@
       "processors": [
         {
           "type": "replaceColor",
-          "to": "foreground"
+          "to": "foreground_colored"
         }
       ]
     }

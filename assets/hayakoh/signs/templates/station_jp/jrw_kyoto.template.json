@@ -7,24 +7,33 @@
   },
   "sign": {
     "front": {
-      "base": "hayakoh:signs/tilesets/jrw4/cobaltblue.png",
+      "base": "hayakoh:signs/tilesets/jrw/wide/jrw_wide.png",
       "processors": [
         {
           "type": "tiler",
-          "cornerSize": 3,
+          "insets": {
+            "uniform": 0
+          },
           "outputWidth": 48,
-          "outputHeight": 16
+          "outputHeight": 16,
+          "tileHorizontal": true,
+          "tileVertical": false
         }
-      ]
+      ],
+      "parent": "hayakoh:signs/tilesets/jrw/wide/jrw_wide_cobaltblue"
     },
     "back": {
       "base": "clicksigns:signs/tilesets/backs/back.png",
       "processors": [
         {
           "type": "tiler",
-          "cornerSize": 4,
+          "insets": {
+            "uniform": 4
+          },
           "outputWidth": 48,
-          "outputHeight": 16
+          "outputHeight": 16,
+          "tileHorizontal": true,
+          "tileVertical": true
         }
       ]
     },
@@ -66,13 +75,12 @@
         "x": 3,
         "y": 3,
         "alignment": "CENTER",
-        "symbol": "hayakoh:signs/symbols/arrows/jrw/left.png",
         "texture": {
           "base": "hayakoh:signs/symbols/arrows/jrw/left.png",
           "processors": [
             {
               "type": "replaceColor",
-              "to": "white"
+              "to": "foreground_colored"
             }
           ]
         },
@@ -83,13 +91,12 @@
         "x": 45,
         "y": 3,
         "alignment": "CENTER",
-        "symbol": "hayakoh:signs/symbols/arrows/jrw/right.png",
         "texture": {
           "base": "hayakoh:signs/symbols/arrows/jrw/right.png",
           "processors": [
             {
               "type": "replaceColor",
-              "to": "white"
+              "to": "foreground_colored"
             }
           ]
         },
@@ -103,7 +110,7 @@
         "scale": 0.44444445,
         "text": "にしおおじ",
         "style": {
-          "color": "white",
+          "color": "foreground_colored",
           "outlineWidth": 1,
           "paddingX": 2,
           "paddingY": 1,
@@ -119,7 +126,7 @@
         "scale": 0.33333334,
         "text": "Nishiōji",
         "style": {
-          "color": "white",
+          "color": "foreground_colored",
           "outlineWidth": 1,
           "paddingX": 2,
           "paddingY": 1,
@@ -135,7 +142,7 @@
         "scale": 0.33333334,
         "text": "니시오지  西大路",
         "style": {
-          "color": "white",
+          "color": "foreground_colored",
           "outlineWidth": 1,
           "paddingX": 2,
           "paddingY": 1,
@@ -151,7 +158,7 @@
         "scale": 0.44444445,
         "text": "やましな",
         "style": {
-          "color": "white",
+          "color": "foreground_colored",
           "outlineWidth": 1,
           "paddingX": 2,
           "paddingY": 1,
@@ -167,7 +174,7 @@
         "scale": 0.33333334,
         "text": "야마시나  山科",
         "style": {
-          "color": "white",
+          "color": "foreground_colored",
           "outlineWidth": 1,
           "paddingX": 2,
           "paddingY": 1,
@@ -183,7 +190,7 @@
         "scale": 0.33333334,
         "text": "Yamashina",
         "style": {
-          "color": "white",
+          "color": "foreground_colored",
           "outlineWidth": 1,
           "paddingX": 2,
           "paddingY": 1,
@@ -196,7 +203,6 @@
         "x": 45,
         "y": 13,
         "alignment": "CENTER",
-        "symbol": "hayakoh:signs/symbols/shapes/square.png",
         "texture": {
           "base": "hayakoh:signs/symbols/shapes/square.png",
           "processors": [

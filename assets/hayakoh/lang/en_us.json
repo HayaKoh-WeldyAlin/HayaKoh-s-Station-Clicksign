@@ -1,9 +1,10 @@
 {
+  "pack.hayakoh.station.description": "Add station signs using ClickSigns by HayaKoh ver 5-0-0 for ClickSigns 2.2",
+
   "hayakoh.pack.name": "HayaKoh",
   "hayakoh.pack.description": "HayaKoh’s sign pack.",
 
   "hayakoh.pack.tilesets.jrw": "JR West",
-  "hayakoh.pack.tilesets.jrw4": "JR West (Quadrilingual)",
 
   "hayakoh.pack.templates.station_jp": "JP Station Signs",
   "hayakoh.pack.templates.station_jp.jre_tokyo": "JR East Tōkyō Sta. (Yamanote Line)",
