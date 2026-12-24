@@ -5,6 +5,7 @@
   "hayakoh.pack.description": "HayaKoh作成の看板パック。",
 
   "hayakoh.pack.tilesets.jrw": "JR西日本",
+  "hayakoh.pack.tilesets.kyoto": "京都市営地下鉄",
 
   "hayakoh.pack.templates.station_jp": "日本の駅名標",
   "hayakoh.pack.templates.station_jp.jre_tokyo": "JR東日本 東京駅（山手線）",
@@ -17,9 +18,13 @@
   "hayakoh.pack.templates.station_jp.irishikawa_kagaonsen": "IRいしかわ鉄道 加賀温泉駅",
   "hayakoh.pack.templates.station_jp.hapiline_fukui": "ハピラインふくい 福井駅",
   "hayakoh.pack.templates.station_jp.hapiline_takefu": "ハピラインふくい 武生駅",
+  "hayakoh.pack.templates.station_jp.kyoto_nagitsuji": "京都市営地下鉄 椥辻駅",
+  "hayakoh.pack.templates.station_jp.kyoto_shijo": "京都市営地下鉄 四条駅",
+  "hayakoh.pack.templates.station_jp.kyoto_takeda": "京都市営地下鉄 竹田駅",
 
   "hayakoh.pack.symbols.shapes": "図形",
   "hayakoh.pack.symbols.arrows.jre": "矢印（JR東日本）",
-  "hayakoh.pack.symbols.arrows.jrw": "矢印（JR西日本）"
+  "hayakoh.pack.symbols.arrows.jrw": "矢印（JR西日本）",
+  "hayakoh.pack.symbols.arrows.kyoto": "矢印（京都市営地下鉄）"
 }
 

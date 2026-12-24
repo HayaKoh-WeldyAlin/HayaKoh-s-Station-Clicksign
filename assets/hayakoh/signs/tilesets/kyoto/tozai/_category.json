@@ -1,0 +1,12 @@
+{
+  "default": {
+    "preset": "hayakoh:signs/presets/kyoto_tozai_colors",
+    "processors": [
+      {
+        "type": "tiler",
+        "insets": {},
+        "tileVertical": false
+      }
+    ]
+  }
+}

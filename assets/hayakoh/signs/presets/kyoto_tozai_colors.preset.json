@@ -1,0 +1,417 @@
+{
+  "colors": {
+    "foreground": "black",
+    "foreground_colored": "white"
+  },
+  "variants": {
+    "forgetmenot": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#ff3300",
+          "to": "#99ccff"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "indigowhite": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#ff3300",
+          "to": "#ccffff"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "cherryblossom": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#ff3300",
+          "to": "#ffcccc"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "redplum": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#ff3300",
+          "to": "#ff0099"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "cosmos": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#ff3300",
+          "to": "#cc6699"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "wisteria": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#ff3300",
+          "to": "#9966cc"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "wisteriapurple": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#ff3300",
+          "to": "#9933cc"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "bellflower": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#ff3300",
+          "to": "#3333cc"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "violet": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#ff3300",
+          "to": "#330099"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "iris": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#ff3300",
+          "to": "#993399"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "peony": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#ff3300",
+          "to": "#cc3399"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "koreancrimson": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#ff3300",
+          "to": "#ff3366"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "vermilion": {
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "persimmon": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#ff3300",
+          "to": "#ff6633"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "kerria": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#ff3300",
+          "to": "#ff9933"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "sunflower": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#ff3300",
+          "to": "#ffc20e"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "lemon": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#ff3300",
+          "to": "#fff450"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "younggrass": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#ff3300",
+          "to": "#C3D825"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "sproutgreen": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#ff3300",
+          "to": "#84AD54"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "pineneedle": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#ff3300",
+          "to": "#839B5C"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "sproutonion": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#ff3300",
+          "to": "#006E54"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "evergreen": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#ff3300",
+          "to": "#007B43"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "youngbamboo": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#ff3300",
+          "to": "#68BE8D"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "greenbamboo": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#ff3300",
+          "to": "#7EBEAB"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "rustypaleonion": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#ff3300",
+          "to": "#5C9291"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "paleonion": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#ff3300",
+          "to": "#00A3AF"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "lightindigo": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#ff3300",
+          "to": "#2792C3"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "ultramarine": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#ff3300",
+          "to": "#4C6CB3"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "lapislazuli": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#ff3300",
+          "to": "#1E50A2"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "navyblue": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#ff3300",
+          "to": "#192F60"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "indigo": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#ff3300",
+          "to": "#165E83"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "noshimeindigo": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#ff3300",
+          "to": "#426579"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    }
+  }
+}

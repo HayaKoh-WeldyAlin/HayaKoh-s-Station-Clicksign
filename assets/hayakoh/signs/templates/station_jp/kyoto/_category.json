@@ -1,0 +1,17 @@
+{
+  "name": {
+    "translate": "hayakoh.pack.symbols.arrows.kyoto"
+  },
+  "priority": 10,
+  "default": {
+    "defaultScale": 0.3,
+    "texture": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "to": "foreground_colored"
+        }
+      ]
+    }
+  }
+}

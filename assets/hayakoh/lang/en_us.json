@@ -5,6 +5,7 @@
   "hayakoh.pack.description": "HayaKoh’s sign pack.",
 
   "hayakoh.pack.tilesets.jrw": "JR West",
+  "hayakoh.pack.tilesets.kyoto": "Kyoto Municipal Subway",
 
   "hayakoh.pack.templates.station_jp": "JP Station Signs",
   "hayakoh.pack.templates.station_jp.jre_tokyo": "JR East Tōkyō Sta. (Yamanote Line)",
@@ -17,8 +18,12 @@
   "hayakoh.pack.templates.station_jp.irishikawa_kagaonsen": "IR Ishikawa Railway Kagaonsen Sta.",
   "hayakoh.pack.templates.station_jp.hapiline_fukui": "Hapi-Line Fukui Fukui Sta.",
   "hayakoh.pack.templates.station_jp.hapiline_takefu": "Hapi-Line Fukui Takefu Sta.",
+  "hayakoh.pack.templates.station_jp.kyoto_nagitsuji": "Kyoto Municipal Subway Nagitsuji Sta.",
+  "hayakoh.pack.templates.station_jp.kyoto_shijo": "Kyoto Municipal Subway Shijo Sta.",
+  "hayakoh.pack.templates.station_jp.kyoto_takeda": "Kyoto Municipal Subway Takeda Sta.",
 
   "hayakoh.pack.symbols.shapes": "Shapes",
   "hayakoh.pack.symbols.arrows.jre": "Arrows (JR East)",
-  "hayakoh.pack.symbols.arrows.jrw": "Arrows (JR West)"
+  "hayakoh.pack.symbols.arrows.jrw": "Arrows (JR West)",
+  "hayakoh.pack.symbols.arrows.kyoto": "Arrows (Kyoto Municipal Subway)"
 }

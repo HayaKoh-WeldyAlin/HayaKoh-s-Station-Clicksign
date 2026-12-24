@@ -1,0 +1,209 @@
+{
+  "meta": {
+    "name": {
+      "translate": "hayakoh.pack.templates.station_jp.kyoto_shijo"
+    },
+    "author": {
+      "text": "HayaKoh"
+    }
+  },
+  "sign": {
+    "front": {
+      "base": "hayakoh:signs/tilesets/kyoto/karasuma.png",
+      "processors": [
+        {
+          "type": "tiler",
+          "insets": {
+            "uniform": 0
+          },
+          "outputWidth": 40,
+          "outputHeight": 16,
+          "tileHorizontal": true,
+          "tileVertical": false
+        }
+      ],
+      "parent": "hayakoh:signs/tilesets/kyoto/karasuma"
+    },
+    "back": {
+      "base": "clicksigns:signs/tilesets/backs/back.png",
+      "processors": [
+        {
+          "type": "tiler",
+          "insets": {
+            "uniform": 4
+          },
+          "outputWidth": 40,
+          "outputHeight": 16,
+          "tileHorizontal": true,
+          "tileVertical": true
+        }
+      ]
+    },
+    "elements": [
+      {
+        "type": "text",
+        "x": 20,
+        "y": 10,
+        "alignment": "TOP_CENTER",
+        "scale": 1.4444444,
+        "text": "しじょう",
+        "style": {
+          "color": "foreground",
+          "outlineWidth": 1,
+          "paddingX": 2,
+          "paddingY": 1,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "text",
+        "x": 20,
+        "y": 10,
+        "alignment": "BOTTOM_CENTER",
+        "scale": 0.6666667,
+        "text": "SHIJO",
+        "style": {
+          "color": "foreground",
+          "outlineWidth": 1,
+          "paddingX": 2,
+          "paddingY": 1,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "text",
+        "x": 20,
+        "y": 3,
+        "alignment": "CENTER",
+        "scale": 0.8888889,
+        "text": "四条",
+        "style": {
+          "color": "foreground",
+          "outlineWidth": 1,
+          "paddingX": 2,
+          "paddingY": 1,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "symbol",
+        "x": 38,
+        "y": 6,
+        "alignment": "CENTER",
+        "texture": {
+          "base": "hayakoh:signs/symbols/arrows/kyoto/right.png",
+          "processors": [
+            {
+              "type": "replaceColor",
+              "to": "foreground_colored"
+            }
+          ],
+          "parent": "hayakoh:signs/symbols/arrows/kyoto/right"
+        },
+        "scale": 0.2
+      },
+      {
+        "type": "symbol",
+        "x": 20,
+        "y": 6,
+        "alignment": "CENTER",
+        "texture": {
+          "base": "hayakoh:signs/symbols/arrows/kyoto/circle.png",
+          "processors": [
+            {
+              "type": "replaceColor",
+              "to": "foreground_colored"
+            }
+          ],
+          "parent": "hayakoh:signs/symbols/arrows/kyoto/circle"
+        },
+        "scale": 0.2
+      },
+      {
+        "type": "symbol",
+        "x": 2,
+        "y": 6,
+        "alignment": "CENTER",
+        "texture": {
+          "base": "hayakoh:signs/symbols/arrows/kyoto/square.png",
+          "processors": [
+            {
+              "type": "replaceColor",
+              "to": "foreground_colored"
+            }
+          ],
+          "parent": "hayakoh:signs/symbols/arrows/kyoto/square"
+        },
+        "scale": 0.2
+      },
+      {
+        "type": "text",
+        "x": 1,
+        "y": 3,
+        "alignment": "CENTER_RIGHT",
+        "scale": 0.6666667,
+        "text": "五条",
+        "style": {
+          "color": "foreground",
+          "outlineWidth": 1,
+          "paddingX": 2,
+          "paddingY": 1,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "text",
+        "x": 1,
+        "y": 1,
+        "alignment": "CENTER_RIGHT",
+        "scale": 0.33333334,
+        "text": "GOJO",
+        "style": {
+          "color": "foreground",
+          "outlineWidth": 1,
+          "paddingX": 2,
+          "paddingY": 1,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "text",
+        "x": 39,
+        "y": 3,
+        "alignment": "CENTER_LEFT",
+        "scale": 0.6666667,
+        "text": "烏丸御池",
+        "style": {
+          "color": "foreground",
+          "outlineWidth": 1,
+          "paddingX": 2,
+          "paddingY": 1,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "text",
+        "x": 39,
+        "y": 1,
+        "alignment": "CENTER_LEFT",
+        "scale": 0.33333334,
+        "text": "KARASUMA OIKE",
+        "style": {
+          "color": "foreground",
+          "outlineWidth": 1,
+          "paddingX": 2,
+          "paddingY": 1,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      }
+    ],
+    "alignment": "CENTER"
+  }
+}
