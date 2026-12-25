@@ -22,11 +22,16 @@ Please download it from the link below.
 
 ## Features
 This was created with the aim of recreating station name signs found within Japan in Minecraft.
-Currently, the following 2 types (exclude the number of differences such as arrows) are available.
+Currently, the following 7 types (exclude the number of differences such as arrows) are available.
 Even if not listed below, it may be possible to use the tiles listed below to create station name signs for other operators.
 
-- JR West (Variations in arrows shapes and line colors)
-- JR East (Variations in arrows shapes)
+- JR West (Various line colors and Hapi-Line Fukui specifications)
+- JR East (Includes a branching arrow)
+- Kintetsu Railway (General-purpose and Keihanna Line specifications)
+- Nankai Railway (Various line colors)
+- Keihan Railway (General-purpose and the specification for Ishiyamadera Station)
+- Osaka Metro (Various line colors)
+- Kyoto Municipal Subway (Karasuma Line specification, Kintetsu-platform specifications at Takeda Station and specifications for each Tozai Line stations + α)
 
 ## Usage examples
 Other images can be viewed in the Gallery.<br>
