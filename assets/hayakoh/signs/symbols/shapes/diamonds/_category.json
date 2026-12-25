@@ -1,0 +1,13 @@
+{
+  "default": {
+    "defaultScale": 0.1,
+    "texture": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "to": "foreground"
+        }
+      ]
+    }
+  }
+}

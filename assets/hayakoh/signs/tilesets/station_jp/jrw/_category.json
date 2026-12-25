@@ -1,0 +1,15 @@
+{
+  "name": {
+    "translate": "hayakoh.pack.tilesets.station_jp.jrw"
+  },
+  "default": {
+    "preset": "hayakoh:signs/presets/jrw_colors",
+    "processors": [
+      {
+        "type": "tiler",
+        "insets": {},
+        "tileVertical": false
+      }
+    ]
+  }
+}

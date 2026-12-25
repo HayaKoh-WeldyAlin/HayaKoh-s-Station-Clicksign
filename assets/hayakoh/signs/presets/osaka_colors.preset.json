@@ -1,0 +1,118 @@
+{
+  "colors": {
+    "foreground": "black",
+    "foreground_colored": "white"
+  },
+  "variants": {
+    "red": {
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "purple": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#e5171f",
+          "to": "#522886"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "blue": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#e5171f",
+          "to": "#0078ba"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "green": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#e5171f",
+          "to": "#019a66"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "pink": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#e5171f",
+          "to": "#e44d93"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "marron": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#e5171f",
+          "to": "#814721"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "yellowgreen": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#e5171f",
+          "to": "#a9cc51"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "black"
+      }
+    },
+    "orange": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#e5171f",
+          "to": "#ee7b1a"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "black"
+      }
+    },
+    "ceruleanblue": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#e5171f",
+          "to": "#00a0de"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    }
+  }
+}

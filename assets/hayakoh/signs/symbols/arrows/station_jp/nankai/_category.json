@@ -1,0 +1,20 @@
+{
+  "priority": 10,
+  "default": {
+    "defaultScale": 0.3,
+    "texture": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#ffffff",
+          "to": "foreground"
+        },
+        {
+          "type": "replaceColor",
+          "from": "#000000",
+          "to": "foreground_colored"
+        }
+      ]
+    }
+  }
+}

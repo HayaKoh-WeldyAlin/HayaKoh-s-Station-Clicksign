@@ -1,0 +1,210 @@
+{
+  "meta": {
+    "name": {
+      "translate": "hayakoh.pack.templates.station_jp.kintetsu_ugata"
+    },
+    "author": {
+      "text": "HayaKoh"
+    }
+  },
+  "sign": {
+    "front": {
+      "base": "hayakoh:signs/tilesets/station_jp/kintetsu/kintetsu.png",
+      "processors": [
+        {
+          "type": "tiler",
+          "insets": {
+            "uniform": 0
+          },
+          "outputWidth": 32,
+          "outputHeight": 16,
+          "tileHorizontal": true,
+          "tileVertical": false
+        }
+      ],
+      "parent": "hayakoh:signs/tilesets/station_jp/kintetsu/kintetsu"
+    },
+    "back": {
+      "base": "clicksigns:signs/tilesets/backs/back.png",
+      "processors": [
+        {
+          "type": "tiler",
+          "insets": {
+            "uniform": 4
+          },
+          "outputWidth": 32,
+          "outputHeight": 16,
+          "tileHorizontal": true,
+          "tileVertical": true
+        }
+      ]
+    },
+    "elements": [
+      {
+        "type": "text",
+        "x": 16,
+        "y": 12,
+        "alignment": "CENTER",
+        "scale": 1.4444444,
+        "text": "鵜  方",
+        "style": {
+          "color": "foreground",
+          "outlineWidth": 1,
+          "paddingX": 2,
+          "paddingY": 1,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "text",
+        "x": 16,
+        "y": 8,
+        "alignment": "CENTER",
+        "scale": 0.5555556,
+        "text": "う が た",
+        "style": {
+          "color": "foreground",
+          "outlineWidth": 1,
+          "paddingX": 2,
+          "paddingY": 1,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "text",
+        "x": 16,
+        "y": 7,
+        "alignment": "BOTTOM_CENTER",
+        "scale": 0.6666667,
+        "text": "Ugata",
+        "style": {
+          "color": "foreground_colored",
+          "outlineWidth": 1,
+          "paddingX": 2,
+          "paddingY": 1,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "symbol",
+        "x": 3,
+        "y": 4,
+        "alignment": "TOP_CENTER",
+        "texture": {
+          "base": "hayakoh:signs/symbols/arrows/station_jp/kintetsu/left.png",
+          "processors": [
+            {
+              "type": "replaceColor",
+              "to": "foreground_colored"
+            }
+          ],
+          "parent": "hayakoh:signs/symbols/arrows/station_jp/kintetsu/left"
+        },
+        "scale": 0.3
+      },
+      {
+        "type": "text",
+        "x": 1,
+        "y": 4,
+        "alignment": "BOTTOM_RIGHT",
+        "scale": 0.44444445,
+        "text": "志摩",
+        "style": {
+          "color": "foreground",
+          "outlineWidth": 1,
+          "paddingX": 2,
+          "paddingY": 1,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "text",
+        "x": 4,
+        "y": 4,
+        "alignment": "BOTTOM_RIGHT",
+        "scale": 0.6666667,
+        "text": "横山",
+        "style": {
+          "color": "foreground",
+          "outlineWidth": 1,
+          "paddingX": 2,
+          "paddingY": 1,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "text",
+        "x": 1,
+        "y": 2,
+        "alignment": "BOTTOM_RIGHT",
+        "scale": 0.33333334,
+        "text": "Shima-Yokoyama",
+        "style": {
+          "color": "foreground",
+          "backgroundColor": "none",
+          "outlineWidth": 1,
+          "paddingX": 0,
+          "paddingY": 3,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "text",
+        "x": 27,
+        "y": 4,
+        "alignment": "BOTTOM_LEFT",
+        "scale": 0.44444445,
+        "text": "志摩",
+        "style": {
+          "color": "foreground",
+          "backgroundColor": "none",
+          "outlineWidth": 1,
+          "paddingX": 2,
+          "paddingY": 0,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "text",
+        "x": 31,
+        "y": 4,
+        "alignment": "BOTTOM_LEFT",
+        "scale": 0.6666667,
+        "text": "神明",
+        "style": {
+          "color": "foreground",
+          "outlineWidth": 1,
+          "paddingX": 2,
+          "paddingY": 1,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "text",
+        "x": 31,
+        "y": 2,
+        "alignment": "BOTTOM_LEFT",
+        "scale": 0.33333334,
+        "text": "Shima-Shimmei",
+        "style": {
+          "color": "foreground",
+          "backgroundColor": "none",
+          "outlineWidth": 1,
+          "paddingX": 0,
+          "paddingY": 3,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      }
+    ],
+    "alignment": "CENTER"
+  }
+}

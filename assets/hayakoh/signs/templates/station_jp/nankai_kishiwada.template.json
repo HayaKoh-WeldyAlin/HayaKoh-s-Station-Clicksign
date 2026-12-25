@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "name": {
+      "translate": "hayakoh.pack.templates.station_jp.nankai_kishiwada"
+    },
+    "author": {
+      "text": "HayaKoh"
+    }
+  },
+  "sign": {
+    "front": {
+      "base": "hayakoh:signs/tilesets/station_jp/nankai/nankai.png",
+      "processors": [
+        {
+          "type": "tiler",
+          "insets": {
+            "uniform": 0
+          },
+          "outputWidth": 40,
+          "outputHeight": 16,
+          "tileHorizontal": true,
+          "tileVertical": false
+        }
+      ],
+      "parent": "hayakoh:signs/tilesets/station_jp/nankai/nankai_blue"
+    },
+    "back": {
+      "base": "clicksigns:signs/tilesets/backs/back.png",
+      "processors": [
+        {
+          "type": "tiler",
+          "insets": {
+            "uniform": 4
+          },
+          "outputWidth": 40,
+          "outputHeight": 16,
+          "tileHorizontal": true,
+          "tileVertical": true
+        }
+      ]
+    },
+    "elements": [
+      {
+        "type": "text",
+        "x": 20,
+        "y": 10,
+        "alignment": "TOP_CENTER",
+        "scale": 1.4444444,
+        "text": "き し わ だ",
+        "style": {
+          "color": "foreground",
+          "outlineWidth": 1,
+          "paddingX": 2,
+          "paddingY": 1,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "text",
+        "x": 20,
+        "y": 10,
+        "alignment": "BOTTOM_CENTER",
+        "scale": 0.6666667,
+        "text": "岸和田",
+        "style": {
+          "color": "foreground",
+          "outlineWidth": 1,
+          "paddingX": 2,
+          "paddingY": 1,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "text",
+        "x": 20,
+        "y": 8,
+        "alignment": "BOTTOM_CENTER",
+        "scale": 0.7777778,
+        "text": "KISHIWADA",
+        "style": {
+          "color": "foreground",
+          "outlineWidth": 1,
+          "paddingX": 2,
+          "paddingY": 1,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "text",
+        "x": 12,
+        "y": 8,
+        "alignment": "BOTTOM_LEFT",
+        "scale": 0.5555556,
+        "text": "기시와다",
+        "style": {
+          "color": "foreground",
+          "outlineWidth": 1,
+          "paddingX": 2,
+          "paddingY": 1,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "text",
+        "x": 28,
+        "y": 8,
+        "alignment": "BOTTOM_RIGHT",
+        "scale": 0.5555556,
+        "text": "岸和田",
+        "style": {
+          "color": "foreground",
+          "outlineWidth": 1,
+          "paddingX": 2,
+          "paddingY": 1,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "symbol",
+        "x": 3,
+        "y": 2,
+        "alignment": "TOP_CENTER",
+        "texture": {
+          "base": "hayakoh:signs/symbols/arrows/station_jp/nankai/left.png",
+          "processors": [
+            {
+              "type": "replaceColor",
+              "to": "foreground",
+              "from": "#ffffff"
+            },
+            {
+              "type": "replaceColor",
+              "to": "foreground_colored",
+              "from": "#000000"
+            }
+          ],
+          "parent": "hayakoh:signs/symbols/arrows/station_jp/nankai/left"
+        },
+        "scale": 0.3
+      },
+      {
+        "type": "symbol",
+        "x": 37,
+        "y": 2,
+        "alignment": "TOP_CENTER",
+        "texture": {
+          "base": "hayakoh:signs/symbols/arrows/station_jp/nankai/right.png",
+          "processors": [
+            {
+              "type": "replaceColor",
+              "to": "foreground",
+              "from": "#ffffff"
+            },
+            {
+              "type": "replaceColor",
+              "to": "foreground_colored",
+              "from": "#000000"
+            }
+          ],
+          "parent": "hayakoh:signs/symbols/arrows/station_jp/nankai/right"
+        },
+        "scale": 0.3
+      },
+      {
+        "type": "text",
+        "x": 6,
+        "y": 2,
+        "alignment": "TOP_RIGHT",
+        "scale": 0.6666667,
+        "text": "和泉大宮",
+        "style": {
+          "color": "foreground_colored",
+          "backgroundColor": "none",
+          "outlineWidth": 1,
+          "paddingX": 0,
+          "paddingY": 1,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "text",
+        "x": 1,
+        "y": 0,
+        "alignment": "TOP_RIGHT",
+        "scale": 0.44444445,
+        "text": "IZUMIŌMIYA",
+        "style": {
+          "color": "foreground_colored",
+          "backgroundColor": "none",
+          "outlineWidth": 1,
+          "paddingX": 2,
+          "paddingY": 1,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "text",
+        "x": 9,
+        "y": 0,
+        "alignment": "TOP_RIGHT",
+        "scale": 0.33333334,
+        "text": "이즈미오미야 和泉大宫",
+        "style": {
+          "color": "foreground_colored",
+          "backgroundColor": "none",
+          "outlineWidth": 1,
+          "paddingX": 3,
+          "paddingY": 2,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "text",
+        "x": 34,
+        "y": 2,
+        "alignment": "TOP_LEFT",
+        "scale": 0.6666667,
+        "text": "蛸地蔵",
+        "style": {
+          "color": "foreground_colored",
+          "backgroundColor": "none",
+          "outlineWidth": 1,
+          "paddingX": 0,
+          "paddingY": 1,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "text",
+        "x": 39,
+        "y": 0,
+        "alignment": "TOP_LEFT",
+        "scale": 0.44444445,
+        "text": "TAKOJIZŌ",
+        "style": {
+          "color": "foreground_colored",
+          "backgroundColor": "none",
+          "outlineWidth": 1,
+          "paddingX": 2,
+          "paddingY": 1,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "text",
+        "x": 32,
+        "y": 0,
+        "alignment": "TOP_LEFT",
+        "scale": 0.33333334,
+        "text": "다코지조 蛸地藏",
+        "style": {
+          "color": "foreground_colored",
+          "backgroundColor": "none",
+          "outlineWidth": 1,
+          "paddingX": 3,
+          "paddingY": 2,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      }
+    ],
+    "alignment": "CENTER"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": {
+    "translate": "hayakoh.pack.tilesets.station_jp.kintetsu"
+  },
+  "default": {
+    "processors": [
+      {
+        "type": "tiler",
+        "insets": {},
+        "tileVertical": false
+      }
+    ],
+    "colors": {
+      "foreground": "black",
+      "foreground_colored": "white"
+    }
+  }
+}

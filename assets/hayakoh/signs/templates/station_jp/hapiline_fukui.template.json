@@ -7,7 +7,7 @@
   },
   "sign": {
     "front": {
-      "base": "hayakoh:signs/tilesets/jrw/jrw.png",
+      "base": "hayakoh:signs/tilesets/station_jp/jrw/jrw.png",
       "processors": [
         {
           "type": "tiler",
@@ -25,7 +25,7 @@
           "from": "#0071bf"
         }
       ],
-      "parent": "hayakoh:signs/tilesets/jrw/jrw_pink"
+      "parent": "hayakoh:signs/tilesets/station_jp/jrw/jrw_pink"
     },
     "back": {
       "base": "clicksigns:signs/tilesets/backs/back.png",
@@ -97,14 +97,14 @@
         "y": 2,
         "alignment": "CENTER",
         "texture": {
-          "base": "hayakoh:signs/symbols/arrows/jrw/triangle/left.png",
+          "base": "hayakoh:signs/symbols/arrows/station_jp/hapiline/left.png",
           "processors": [
             {
               "type": "replaceColor",
               "to": "foreground_colored"
             }
           ],
-          "parent": "hayakoh:signs/symbols/arrows/jrw/triangle/left"
+          "parent": "hayakoh:signs/symbols/arrows/station_jp/hapiline/left"
         },
         "scale": 0.3
       },
@@ -114,14 +114,14 @@
         "y": 2,
         "alignment": "CENTER",
         "texture": {
-          "base": "hayakoh:signs/symbols/arrows/jrw/triangle/right.png",
+          "base": "hayakoh:signs/symbols/arrows/station_jp/hapiline/right.png",
           "processors": [
             {
               "type": "replaceColor",
               "to": "foreground_colored"
             }
           ],
-          "parent": "hayakoh:signs/symbols/arrows/jrw/triangle/right"
+          "parent": "hayakoh:signs/symbols/arrows/station_jp/hapiline/right"
         },
         "scale": 0.3
       },
@@ -195,7 +195,7 @@
         "y": 10,
         "alignment": "CENTER",
         "texture": {
-          "base": "hayakoh:signs/symbols/shapes/6diamonds.png",
+          "base": "hayakoh:signs/symbols/shapes/diamonds/6diamonds.png",
           "processors": [
             {
               "type": "replaceColor",
@@ -211,7 +211,7 @@
         "y": 7,
         "alignment": "CENTER",
         "texture": {
-          "base": "hayakoh:signs/symbols/shapes/4diamonds.png",
+          "base": "hayakoh:signs/symbols/shapes/diamonds/4diamonds.png",
           "processors": [
             {
               "type": "replaceColor",
@@ -227,7 +227,7 @@
         "y": 13,
         "alignment": "CENTER",
         "texture": {
-          "base": "hayakoh:signs/symbols/shapes/diamond_b.png",
+          "base": "hayakoh:signs/symbols/shapes/diamonds/diamond_b.png",
           "processors": [
             {
               "type": "replaceColor",
@@ -243,7 +243,7 @@
         "y": 11,
         "alignment": "CENTER_RIGHT",
         "texture": {
-          "base": "hayakoh:signs/symbols/shapes/diamond_b.png",
+          "base": "hayakoh:signs/symbols/shapes/diamonds/diamond_b.png",
           "processors": [
             {
               "type": "replaceColor",
@@ -264,7 +264,7 @@
         "y": 10,
         "alignment": "CENTER_RIGHT",
         "texture": {
-          "base": "hayakoh:signs/symbols/shapes/diamond_b.png",
+          "base": "hayakoh:signs/symbols/shapes/diamonds/diamond_b.png",
           "processors": [
             {
               "type": "replaceColor",
@@ -285,7 +285,7 @@
         "y": 7,
         "alignment": "CENTER",
         "texture": {
-          "base": "hayakoh:signs/symbols/shapes/2diamonds_a.png",
+          "base": "hayakoh:signs/symbols/shapes/diamonds/2diamonds_a.png",
           "processors": [
             {
               "type": "replaceColor",
@@ -301,7 +301,7 @@
         "y": 13,
         "alignment": "CENTER",
         "texture": {
-          "base": "hayakoh:signs/symbols/shapes/2diamonds_a.png",
+          "base": "hayakoh:signs/symbols/shapes/diamonds/2diamonds_a.png",
           "processors": [
             {
               "type": "replaceColor",
@@ -322,7 +322,7 @@
         "y": 6,
         "alignment": "CENTER",
         "texture": {
-          "base": "hayakoh:signs/symbols/shapes/2diamonds_b.png",
+          "base": "hayakoh:signs/symbols/shapes/diamonds/2diamonds_b.png",
           "processors": [
             {
               "type": "replaceColor",
@@ -343,7 +343,7 @@
         "y": 6,
         "alignment": "CENTER",
         "texture": {
-          "base": "hayakoh:signs/symbols/shapes/diamond_a.png",
+          "base": "hayakoh:signs/symbols/shapes/diamonds/diamond_a.png",
           "processors": [
             {
               "type": "replaceColor",
@@ -359,7 +359,7 @@
         "y": 10,
         "alignment": "CENTER",
         "texture": {
-          "base": "hayakoh:signs/symbols/shapes/diamond_a.png",
+          "base": "hayakoh:signs/symbols/shapes/diamonds/diamond_a.png",
           "processors": [
             {
               "type": "replaceColor",
@@ -375,7 +375,7 @@
         "y": 15,
         "alignment": "CENTER",
         "texture": {
-          "base": "hayakoh:signs/symbols/shapes/diamond_b.png",
+          "base": "hayakoh:signs/symbols/shapes/diamonds/diamond_b.png",
           "processors": [
             {
               "type": "replaceColor",
@@ -391,7 +391,7 @@
         "y": 13,
         "alignment": "CENTER",
         "texture": {
-          "base": "hayakoh:signs/symbols/shapes/diamond_b.png",
+          "base": "hayakoh:signs/symbols/shapes/diamonds/diamond_b.png",
           "processors": [
             {
               "type": "replaceColor",

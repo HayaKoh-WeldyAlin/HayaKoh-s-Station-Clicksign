@@ -1,0 +1,19 @@
+{
+  "name": {
+    "translate": "hayakoh.pack.tilesets.station_jp.osaka"
+  },
+  "default": {
+    "preset": "hayakoh:signs/presets/osaka_colors",
+    "processors": [
+      {
+        "type": "tiler",
+        "insets": {},
+        "tileVertical": false
+      }
+    ],
+    "colors": {
+      "foreground": "black",
+      "foreground_colored": "white"
+    }
+  }
+}

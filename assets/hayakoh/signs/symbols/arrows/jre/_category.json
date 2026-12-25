@@ -1,9 +1,0 @@
-{
-  "name": {
-    "translate": "hayakoh.pack.symbols.arrows.jre"
-  },
-  "priority": 10,
-  "default": {
-    "defaultScale": 0.4
-  }
-}

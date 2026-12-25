@@ -1,0 +1,13 @@
+{
+  "processors": [
+    {
+      "type": "tiler",
+      "insets": {},
+      "tileVertical": false
+    }
+  ],
+  "colors": {
+    "foreground": "white",
+    "foreground_colored": "#3D1C75"
+  }
+}

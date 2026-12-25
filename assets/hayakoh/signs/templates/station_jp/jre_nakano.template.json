@@ -34,9 +34,9 @@
         "x": 0,
         "y": 5,
         "alignment": "CENTER_RIGHT",
-        "symbol": "hayakoh:signs/symbols/arrows/jre/linecolor.png",
+        "symbol": "hayakoh:signs/symbols/arrows/station_jp/jre/linecolor.png",
         "texture": {
-          "base": "hayakoh:signs/symbols/arrows/jre/linecolor.png",
+          "base": "hayakoh:signs/symbols/arrows/station_jp/jre/linecolor.png",
           "processors": [
             {
               "type": "tiler",
@@ -58,9 +58,9 @@
         "x": 29,
         "y": 5,
         "alignment": "CENTER",
-        "symbol": "hayakoh:signs/symbols/arrows/jre/linecolor.png",
+        "symbol": "hayakoh:signs/symbols/arrows/station_jp/jre/linecolor.png",
         "texture": {
-          "base": "hayakoh:signs/symbols/arrows/jre/linecolor.png",
+          "base": "hayakoh:signs/symbols/arrows/station_jp/jre/linecolor.png",
           "processors": [
             {
               "type": "tiler",
@@ -77,9 +77,9 @@
         "x": 40,
         "y": 5,
         "alignment": "CENTER",
-        "symbol": "hayakoh:signs/symbols/arrows/jre/forked_right.png",
+        "symbol": "hayakoh:signs/symbols/arrows/station_jp/jre/forked_right.png",
         "texture": {
-          "base": "hayakoh:signs/symbols/arrows/jre/forked_right.png",
+          "base": "hayakoh:signs/symbols/arrows/station_jp/jre/forked_right.png",
           "processors": []
         },
         "scale": 0.4
@@ -89,9 +89,9 @@
         "x": 24,
         "y": 5,
         "alignment": "CENTER",
-        "symbol": "hayakoh:signs/symbols/arrows/jre/linecolor.png",
+        "symbol": "hayakoh:signs/symbols/arrows/station_jp/jre/linecolor.png",
         "texture": {
-          "base": "hayakoh:signs/symbols/arrows/jre/linecolor.png",
+          "base": "hayakoh:signs/symbols/arrows/station_jp/jre/linecolor.png",
           "processors": [
             {
               "type": "replaceColor",

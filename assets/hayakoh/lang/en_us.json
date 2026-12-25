@@ -4,8 +4,13 @@
   "hayakoh.pack.name": "HayaKoh",
   "hayakoh.pack.description": "HayaKoh’s sign pack.",
 
-  "hayakoh.pack.tilesets.jrw": "JR West",
-  "hayakoh.pack.tilesets.kyoto": "Kyoto Municipal Subway",
+  "hayakoh.pack.tilesets.station_jp": "JP Station name sign",
+  "hayakoh.pack.tilesets.station_jp.jrw": "JR West",
+  "hayakoh.pack.tilesets.station_jp.kintetsu": "Kintetsu Railway",
+  "hayakoh.pack.tilesets.station_jp.nankai": "Nankai Railway",
+  "hayakoh.pack.tilesets.station_jp.keihan": "Keihan Railway",
+  "hayakoh.pack.tilesets.station_jp.osaka": "Osaka Metro",
+  "hayakoh.pack.tilesets.station_jp.kyoto": "Kyoto Municipal Subway",
 
   "hayakoh.pack.templates.station_jp": "JP Station Signs",
   "hayakoh.pack.templates.station_jp.jre_tokyo": "JR East Tōkyō Sta. (Yamanote Line)",
@@ -18,12 +23,18 @@
   "hayakoh.pack.templates.station_jp.irishikawa_kagaonsen": "IR Ishikawa Railway Kagaonsen Sta.",
   "hayakoh.pack.templates.station_jp.hapiline_fukui": "Hapi-Line Fukui Fukui Sta.",
   "hayakoh.pack.templates.station_jp.hapiline_takefu": "Hapi-Line Fukui Takefu Sta.",
+  "hayakoh.pack.templates.station_jp.kintetsu_saidaiji": "Kintetsu Railway Yamato-Saidaiji Sta.",
+  "hayakoh.pack.templates.station_jp.kintetsu_ugata": "Kintetsu Railway Ugata Sta.",
+  "hayakoh.pack.templates.station_jp.kintetsu_ikoma": "Kintetsu Railway Ikoma Sta. (Keihanna Line)",
+  "hayakoh.pack.templates.station_jp.nankai_kishiwada": "Nankai Railway Kishiwada Sta.",
+  "hayakoh.pack.templates.station_jp.keihan_fukakusa": "Keihan Railway Ryukokudai-mae-fukakusa Sta.",
+  "hayakoh.pack.templates.station_jp.keihan_chushojima": "Keihan Railway Chushojima Sta. (Uji Line)",
+  "hayakoh.pack.templates.station_jp.keihan_ishiyamadera": "Keihan Railway Ishiyamadera Sta.",
+  "hayakoh.pack.templates.station_jp.osaka_umeda": "Osaka Metro Umeda Sta.",
   "hayakoh.pack.templates.station_jp.kyoto_nagitsuji": "Kyoto Municipal Subway Nagitsuji Sta.",
   "hayakoh.pack.templates.station_jp.kyoto_shijo": "Kyoto Municipal Subway Shijo Sta.",
-  "hayakoh.pack.templates.station_jp.kyoto_takeda": "Kyoto Municipal Subway Takeda Sta.",
+  "hayakoh.pack.templates.station_jp.kyoto_takeda": "Kyoto Municipal Subway Takeda Sta. (Kintetsu Line)",
 
   "hayakoh.pack.symbols.shapes": "Shapes",
-  "hayakoh.pack.symbols.arrows.jre": "Arrows (JR East)",
-  "hayakoh.pack.symbols.arrows.jrw": "Arrows (JR West)",
-  "hayakoh.pack.symbols.arrows.kyoto": "Arrows (Kyoto Municipal Subway)"
+  "hayakoh.pack.symbols.arrows.station_jp": "Arrows (JP Station)"
 }

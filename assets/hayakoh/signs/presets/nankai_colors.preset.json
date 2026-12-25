@@ -1,0 +1,53 @@
+{
+  "colors": {
+    "foreground": "black",
+    "foreground_colored": "white"
+  },
+  "variants": {
+    "blue": {
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "purple": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#3288BA",
+          "to": "#7468BD"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "green": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#3288BA",
+          "to": "#159C48"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    },
+    "lime": {
+      "processors": [
+        {
+          "type": "replaceColor",
+          "from": "#3288BA",
+          "to": "#99C221"
+        }
+      ],
+      "colors": {
+        "foreground": "black",
+        "foreground_colored": "white"
+      }
+    }
+  }
+}

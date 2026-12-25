@@ -3,6 +3,7 @@
     "translate": "hayakoh.pack.symbols.shapes"
   },
   "default": {
+    "defaultScale": 0.4,
     "texture": {
       "processors": [
         {

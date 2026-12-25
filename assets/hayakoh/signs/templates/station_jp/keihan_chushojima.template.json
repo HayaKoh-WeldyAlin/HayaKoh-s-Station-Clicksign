@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "name": {
+      "translate": "hayakoh.pack.templates.station_jp.keihan_chushojima"
+    },
+    "author": {
+      "text": "HayaKoh"
+    }
+  },
+  "sign": {
+    "front": {
+      "base": "hayakoh:signs/tilesets/station_jp/keihan/keihan.png",
+      "processors": [
+        {
+          "type": "tiler",
+          "insets": {
+            "uniform": 0
+          },
+          "outputWidth": 40,
+          "outputHeight": 16,
+          "tileHorizontal": true,
+          "tileVertical": false
+        }
+      ],
+      "parent": "hayakoh:signs/tilesets/station_jp/keihan/keihan"
+    },
+    "back": {
+      "base": "clicksigns:signs/tilesets/backs/back.png",
+      "processors": [
+        {
+          "type": "tiler",
+          "insets": {
+            "uniform": 4
+          },
+          "outputWidth": 40,
+          "outputHeight": 16,
+          "tileHorizontal": true,
+          "tileVertical": true
+        }
+      ]
+    },
+    "elements": [
+      {
+        "type": "text",
+        "x": 20,
+        "y": 12,
+        "alignment": "CENTER",
+        "scale": 1.6666666,
+        "text": "中書島",
+        "style": {
+          "color": "foreground",
+          "outlineWidth": 1,
+          "paddingX": 2,
+          "paddingY": 1,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "text",
+        "x": 20,
+        "y": 9,
+        "alignment": "BOTTOM_CENTER",
+        "scale": 0.5555556,
+        "text": "ちゅうしょじま",
+        "style": {
+          "color": "foreground",
+          "outlineWidth": 1,
+          "paddingX": 2,
+          "paddingY": 1,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "text",
+        "x": 20,
+        "y": 6,
+        "alignment": "BOTTOM_CENTER",
+        "scale": 0.44444445,
+        "text": "Chushojima",
+        "style": {
+          "color": "foreground_colored",
+          "outlineWidth": 1,
+          "paddingX": 2,
+          "paddingY": 1,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "symbol",
+        "x": 9,
+        "y": 4,
+        "alignment": "TOP_CENTER",
+        "texture": {
+          "base": "hayakoh:signs/symbols/arrows/station_jp/keihan/rectangle.png",
+          "processors": [
+            {
+              "type": "replaceColor",
+              "to": "foreground_colored"
+            }
+          ],
+          "parent": "hayakoh:signs/symbols/arrows/station_jp/keihan/rectangle"
+        },
+        "scale": 0.3
+      },
+      {
+        "type": "symbol",
+        "x": 31,
+        "y": 4,
+        "alignment": "TOP_CENTER",
+        "texture": {
+          "base": "hayakoh:signs/symbols/arrows/station_jp/keihan/right.png",
+          "processors": [
+            {
+              "type": "replaceColor",
+              "to": "foreground_colored"
+            }
+          ],
+          "parent": "hayakoh:signs/symbols/arrows/station_jp/keihan/right"
+        },
+        "scale": 0.3
+      },
+      {
+        "type": "text",
+        "x": 2,
+        "y": 4,
+        "alignment": "BOTTOM_RIGHT",
+        "scale": 0.5555556,
+        "text": "淀",
+        "style": {
+          "color": "foreground",
+          "backgroundColor": "none",
+          "outlineWidth": 1,
+          "paddingX": 1,
+          "paddingY": 1,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "text",
+        "x": 2,
+        "y": 2,
+        "alignment": "BOTTOM_RIGHT",
+        "scale": 0.33333334,
+        "text": "Yodo",
+        "style": {
+          "color": "foreground",
+          "backgroundColor": "none",
+          "outlineWidth": 1,
+          "paddingX": 1,
+          "paddingY": 2,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "text",
+        "x": 5,
+        "y": 4,
+        "alignment": "BOTTOM_RIGHT",
+        "scale": 0.44444445,
+        "text": "京阪本線",
+        "style": {
+          "color": "foreground",
+          "backgroundColor": "none",
+          "outlineWidth": 1,
+          "paddingX": 0,
+          "paddingY": 3,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "text",
+        "x": 38,
+        "y": 4,
+        "alignment": "BOTTOM_LEFT",
+        "scale": 0.5555556,
+        "text": "観月橋",
+        "style": {
+          "color": "foreground",
+          "backgroundColor": "none",
+          "outlineWidth": 1,
+          "paddingX": 1,
+          "paddingY": 1,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "text",
+        "x": 38,
+        "y": 2,
+        "alignment": "BOTTOM_LEFT",
+        "scale": 0.33333334,
+        "text": "Kangetsukyo",
+        "style": {
+          "color": "foreground",
+          "backgroundColor": "none",
+          "outlineWidth": 1,
+          "paddingX": 1,
+          "paddingY": 2,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      },
+      {
+        "type": "text",
+        "x": 32,
+        "y": 4,
+        "alignment": "BOTTOM_LEFT",
+        "scale": 0.44444445,
+        "text": "宇治線",
+        "style": {
+          "color": "foreground",
+          "backgroundColor": "none",
+          "outlineWidth": 1,
+          "paddingX": 0,
+          "paddingY": 3,
+          "textAlignment": 1,
+          "lineGap": 0
+        }
+      }
+    ],
+    "alignment": "CENTER"
+  }
+}

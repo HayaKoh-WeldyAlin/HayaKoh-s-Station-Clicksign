@@ -9,7 +9,7 @@
   },
   "sign": {
     "front": {
-      "base": "hayakoh:signs/tilesets/kyoto/tozai/tozai.png",
+      "base": "hayakoh:signs/tilesets/station_jp/kyoto/tozai/tozai.png",
       "processors": [
         {
           "type": "tiler",
@@ -27,7 +27,7 @@
           "from": "#ff3300"
         }
       ],
-      "parent": "hayakoh:signs/tilesets/kyoto/tozai/tozai_cosmos"
+      "parent": "hayakoh:signs/tilesets/station_jp/kyoto/tozai/tozai_cosmos"
     },
     "back": {
       "base": "clicksigns:signs/tilesets/backs/back.png",
@@ -99,14 +99,14 @@
         "y": 2,
         "alignment": "CENTER",
         "texture": {
-          "base": "hayakoh:signs/symbols/arrows/kyoto/right.png",
+          "base": "hayakoh:signs/symbols/arrows/station_jp/kyoto/right.png",
           "processors": [
             {
               "type": "replaceColor",
               "to": "foreground_colored"
             }
           ],
-          "parent": "hayakoh:signs/symbols/arrows/kyoto/right"
+          "parent": "hayakoh:signs/symbols/arrows/station_jp/kyoto/right"
         },
         "scale": 0.3
       },

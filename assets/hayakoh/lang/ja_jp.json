@@ -4,8 +4,13 @@
   "hayakoh.pack.name": "HayaKoh",
   "hayakoh.pack.description": "HayaKoh作成の看板パック。",
 
-  "hayakoh.pack.tilesets.jrw": "JR西日本",
-  "hayakoh.pack.tilesets.kyoto": "京都市営地下鉄",
+  "hayakoh.pack.tilesets.station_jp": "日本の駅名標",
+  "hayakoh.pack.tilesets.station_jp.jrw": "JR西日本",
+  "hayakoh.pack.tilesets.station_jp.kintetsu": "近鉄",
+  "hayakoh.pack.tilesets.station_jp.nankai": "南海電鉄",
+  "hayakoh.pack.tilesets.station_jp.keihan": "京阪電鉄",
+  "hayakoh.pack.tilesets.station_jp.osaka": "大阪メトロ",
+  "hayakoh.pack.tilesets.station_jp.kyoto": "京都市営地下鉄",
 
   "hayakoh.pack.templates.station_jp": "日本の駅名標",
   "hayakoh.pack.templates.station_jp.jre_tokyo": "JR東日本 東京駅（山手線）",
@@ -18,13 +23,18 @@
   "hayakoh.pack.templates.station_jp.irishikawa_kagaonsen": "IRいしかわ鉄道 加賀温泉駅",
   "hayakoh.pack.templates.station_jp.hapiline_fukui": "ハピラインふくい 福井駅",
   "hayakoh.pack.templates.station_jp.hapiline_takefu": "ハピラインふくい 武生駅",
+  "hayakoh.pack.templates.station_jp.kintetsu_saidaiji": "近鉄 大和西大寺駅",
+  "hayakoh.pack.templates.station_jp.kintetsu_ugata": "近鉄 鵜方駅",
+  "hayakoh.pack.templates.station_jp.kintetsu_ikoma": "近鉄 生駒駅（けいはんな線）",
+  "hayakoh.pack.templates.station_jp.nankai_kishiwada": "南海電鉄 岸和田駅",
+  "hayakoh.pack.templates.station_jp.keihan_fukakusa": "京阪電鉄 龍谷大前深草駅",
+  "hayakoh.pack.templates.station_jp.keihan_chushojima": "京阪電鉄 中書島駅（宇治線）",
+  "hayakoh.pack.templates.station_jp.keihan_ishiyamadera": "京阪電鉄 石山寺駅",
+  "hayakoh.pack.templates.station_jp.osaka_umeda": "大阪メトロ 梅田駅",
   "hayakoh.pack.templates.station_jp.kyoto_nagitsuji": "京都市営地下鉄 椥辻駅",
   "hayakoh.pack.templates.station_jp.kyoto_shijo": "京都市営地下鉄 四条駅",
-  "hayakoh.pack.templates.station_jp.kyoto_takeda": "京都市営地下鉄 竹田駅",
+  "hayakoh.pack.templates.station_jp.kyoto_takeda": "京都市営地下鉄 竹田駅（近鉄線）",
 
   "hayakoh.pack.symbols.shapes": "図形",
-  "hayakoh.pack.symbols.arrows.jre": "矢印（JR東日本）",
-  "hayakoh.pack.symbols.arrows.jrw": "矢印（JR西日本）",
-  "hayakoh.pack.symbols.arrows.kyoto": "矢印（京都市営地下鉄）"
+  "hayakoh.pack.symbols.arrows.station_jp": "矢印（日本の駅）"
 }
-

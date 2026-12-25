@@ -9,7 +9,7 @@
   },
   "sign": {
     "front": {
-      "base": "hayakoh:signs/tilesets/kyoto/karasuma.png",
+      "base": "hayakoh:signs/tilesets/station_jp/kyoto/karasuma.png",
       "processors": [
         {
           "type": "tiler",
@@ -22,7 +22,7 @@
           "tileVertical": false
         }
       ],
-      "parent": "hayakoh:signs/tilesets/kyoto/karasuma"
+      "parent": "hayakoh:signs/tilesets/station_jp/kyoto/karasuma"
     },
     "back": {
       "base": "clicksigns:signs/tilesets/backs/back.png",
@@ -94,14 +94,14 @@
         "y": 6,
         "alignment": "CENTER",
         "texture": {
-          "base": "hayakoh:signs/symbols/arrows/kyoto/right.png",
+          "base": "hayakoh:signs/symbols/arrows/station_jp/kyoto/right.png",
           "processors": [
             {
               "type": "replaceColor",
               "to": "foreground_colored"
             }
           ],
-          "parent": "hayakoh:signs/symbols/arrows/kyoto/right"
+          "parent": "hayakoh:signs/symbols/arrows/station_jp/kyoto/right"
         },
         "scale": 0.2
       },
@@ -111,14 +111,14 @@
         "y": 6,
         "alignment": "CENTER",
         "texture": {
-          "base": "hayakoh:signs/symbols/arrows/kyoto/circle.png",
+          "base": "hayakoh:signs/symbols/arrows/station_jp/kyoto/circle.png",
           "processors": [
             {
               "type": "replaceColor",
               "to": "foreground_colored"
             }
           ],
-          "parent": "hayakoh:signs/symbols/arrows/kyoto/circle"
+          "parent": "hayakoh:signs/symbols/arrows/station_jp/kyoto/circle"
         },
         "scale": 0.2
       },
@@ -128,14 +128,14 @@
         "y": 6,
         "alignment": "CENTER",
         "texture": {
-          "base": "hayakoh:signs/symbols/arrows/kyoto/square.png",
+          "base": "hayakoh:signs/symbols/arrows/station_jp/kyoto/square.png",
           "processors": [
             {
               "type": "replaceColor",
               "to": "foreground_colored"
             }
           ],
-          "parent": "hayakoh:signs/symbols/arrows/kyoto/square"
+          "parent": "hayakoh:signs/symbols/arrows/station_jp/kyoto/square"
         },
         "scale": 0.2
       },

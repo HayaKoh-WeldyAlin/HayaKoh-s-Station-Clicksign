@@ -7,7 +7,7 @@
   },
     "sign": {
     "front": {
-      "base": "hayakoh:signs/tilesets/jrw/jrw.png",
+      "base": "hayakoh:signs/tilesets/station_jp/jrw/jrw.png",
       "processors": [
         {
           "type": "tiler",
@@ -30,7 +30,7 @@
           "from": "#ffffff"
         }
       ],
-      "parent": "hayakoh:signs/tilesets/jrw/jrw_vermillion_black"
+      "parent": "hayakoh:signs/tilesets/station_jp/jrw/jrw_vermillion_black"
     },
     "back": {
       "base": "clicksigns:signs/tilesets/backs/back.png",
@@ -86,7 +86,7 @@
         "y": 2,
         "alignment": "CENTER",
         "texture": {
-          "base": "hayakoh:signs/symbols/arrows/jrw/right.png",
+          "base": "hayakoh:signs/symbols/arrows/station_jp/jrw/right.png",
           "processors": [
             {
               "type": "replaceColor",
